@@ -1,0 +1,19 @@
+{
+  "name": "Cuaderno Fitness",
+  "short_name": "Fitness",
+  "description": "Registro de entrenamientos, planes de fuerza y kettlebell, y nutrición deportiva con base BEDCA.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f1ea",
+  "theme_color": "#2f6b50",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

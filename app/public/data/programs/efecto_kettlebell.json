@@ -1,0 +1,2172 @@
+{
+  "schema_version": "1.0",
+  "program_id": "efecto_kettlebell",
+  "name": "Efecto*Kettlebell",
+  "source": "ProgramaEfectoKettlebell-FitnessRevolucionario.pdf",
+  "author": "Fitness Revolucionario (Marcos Vázquez)",
+  "duration_weeks": 10,
+  "days_per_week": 4,
+  "recommended_schedule": "Lunes - Martes - Jueves - Viernes (descanso miércoles y fin de semana)",
+  "recommended_weights_kg": {
+    "hombre": {
+      "baja_condicion": 12,
+      "normal": 16,
+      "fuerte": 20
+    },
+    "mujer": {
+      "baja_condicion": 6,
+      "normal": 8,
+      "fuerte": 12
+    },
+    "progression_timeline": "Típicamente subir de peso cada 6-8 meses (o añadir bandas elásticas / doble KB).",
+    "source_page": 26
+  },
+  "session_components": {
+    "warmup": {
+      "duration_minutes": [
+        5,
+        10
+      ],
+      "options": [
+        {
+          "id": "warmup_1",
+          "name": "Calentamiento 1 (2 rondas)",
+          "rounds": 2,
+          "items": [
+            "10 giros de cuello (5 por sentido)",
+            "20 giros de brazos (10 por sentido)",
+            "20 giros de hombro (10 por sentido)",
+            "20 giros de muñeca (10 por sentido)",
+            {
+              "exercise_id": "air_squat",
+              "reps": "15"
+            },
+            {
+              "exercise_id": "hip_raise",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "jump_rope",
+              "duration_seconds": 60,
+              "notes": "O correr en el sitio"
+            }
+          ]
+        },
+        {
+          "id": "warmup_2",
+          "name": "Calentamiento 2 (1 secuencia)",
+          "rounds": 1,
+          "items": [
+            {
+              "exercise_id": "kb_around_the_world",
+              "reps": "20"
+            },
+            {
+              "exercise_id": "kb_figure_eight",
+              "reps": "10",
+              "notes": "20 pases entre piernas"
+            },
+            {
+              "exercise_id": "jump_rope",
+              "duration_seconds": 60
+            },
+            {
+              "exercise_id": "hip_raise",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "air_squat",
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_atw_figure_eight",
+              "duration_seconds": 60
+            },
+            {
+              "exercise_id": "kb_halo",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "air_squat",
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_windmill_no_weight",
+              "reps": "10",
+              "notes": "5 por lado"
+            },
+            {
+              "exercise_id": "jump_rope",
+              "duration_seconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    "main_workout": {
+      "duration_minutes": [
+        20,
+        40
+      ]
+    },
+    "cooldown_mobility": {
+      "duration_minutes": [
+        5,
+        10
+      ]
+    },
+    "source_pages": [
+      206,
+      207,
+      208,
+      209
+    ]
+  },
+  "levels": [
+    {
+      "id": "basico",
+      "label": "Básico",
+      "criteria": "3 o más simplificaciones/versiones 'más fácil' en la sesión."
+    },
+    {
+      "id": "basico_intermedio",
+      "label": "Básico/Intermedio",
+      "criteria": "1-2 simplificaciones/versiones 'más fácil'."
+    },
+    {
+      "id": "intermedio",
+      "label": "Intermedio",
+      "criteria": "Sin simplificaciones; estándar prescrito."
+    },
+    {
+      "id": "intermedio_avanzado",
+      "label": "Intermedio/Avanzado",
+      "criteria": "Todo estándar + 2 o más ejercicios en versión avanzada / doble KB."
+    },
+    {
+      "id": "avanzado",
+      "label": "Avanzado",
+      "criteria": "Todos los ejercicios en versión avanzada / doble KB y criterios de mayor dificultad."
+    }
+  ],
+  "scaling_matrix": [
+    {
+      "exercise_id": "kb_deadlift",
+      "easier": null,
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_suitcase_deadlift",
+      "easier": "kb_deadlift",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_sumo_deadlift",
+      "easier": null,
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_single_leg_deadlift",
+      "easier": null,
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_deadlift_high_pull",
+      "easier": "kb_deadlift",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": false
+    },
+    {
+      "exercise_id": "kb_squat",
+      "easier": null,
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": false
+    },
+    {
+      "exercise_id": "kb_rack_squat",
+      "easier": "kb_squat (apoyo mano opuesta)",
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_jump_squat",
+      "easier": "Sin kettlebell",
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": false
+    },
+    {
+      "exercise_id": "kb_pistol_squat",
+      "easier": "Con apoyo",
+      "bodyweight": true,
+      "harder": "Con kettlebell",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_lunge",
+      "easier": null,
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_lateral_lunge",
+      "easier": "kb_lunge",
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_swing",
+      "easier": null,
+      "bodyweight": false,
+      "harder": "kb_american_swing",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_one_arm_swing",
+      "easier": "kb_swing",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_power_swing",
+      "easier": "kb_swing",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_clean",
+      "easier": "Clean falso (2 manos)",
+      "bodyweight": false,
+      "harder": "kb_dead_clean / kb_bottom_up_clean",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_dead_clean",
+      "easier": "kb_clean",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_clean_press",
+      "easier": null,
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_press",
+      "easier": "Usar ambas manos (1 KB)",
+      "bodyweight": false,
+      "harder": "kb_bottom_up_press / kb_alternating_press",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_floor_press",
+      "easier": "push_up",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_snatch",
+      "easier": "kb_high_pull",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_high_pull",
+      "easier": null,
+      "bodyweight": false,
+      "harder": "kb_snatch",
+      "double_kb": false
+    },
+    {
+      "exercise_id": "kb_dead_snatch",
+      "easier": "kb_snatch",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_row",
+      "easier": null,
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_renegade_row",
+      "easier": "kb_row / renegade row 1 lado",
+      "bodyweight": false,
+      "harder": "kb_renegade_row_push_up",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_bottom_up_push_up",
+      "easier": "Sobre cuerpo KB o con rodillas",
+      "bodyweight": true,
+      "harder": null,
+      "double_kb": false
+    },
+    {
+      "exercise_id": "kb_turkish_get_up",
+      "easier": "kb_half_tgu",
+      "bodyweight": true,
+      "harder": "Parada 2-3 s en cada transición",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_high_windmill",
+      "easier": "kb_low_windmill",
+      "bodyweight": true,
+      "harder": "kb_double_windmill",
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_thruster",
+      "easier": "kb_squat_press",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    },
+    {
+      "exercise_id": "kb_burpee_clean_press",
+      "easier": "burpee",
+      "bodyweight": false,
+      "harder": null,
+      "double_kb": true
+    }
+  ],
+  "blocks": [
+    {
+      "id": "fundamentos",
+      "name": "Bloque Fundamentos",
+      "weeks": [
+        1,
+        2
+      ],
+      "focus": "Técnica básica, swings y levantamientos turcos (Yin y Yang). 3 días + 1 práctica."
+    },
+    {
+      "id": "fuerza",
+      "name": "Bloque Fuerza",
+      "weeks": [
+        3,
+        4
+      ],
+      "focus": "Movimientos grind, fuerza y combinados + finalizador corporal."
+    },
+    {
+      "id": "potencia",
+      "name": "Bloque Potencia",
+      "weeks": [
+        5,
+        6
+      ],
+      "focus": "Movimientos balísticos y pliométricos (potencia = masa x velocidad)."
+    },
+    {
+      "id": "acondicionamiento",
+      "name": "Bloque Acondicionamiento y Quema de Grasa",
+      "weeks": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "focus": "Intervalos, rondas, Tabata, AMRAP, escaleras y pirámides."
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "block": "fundamentos",
+      "source_pages": [
+        218,
+        219
+      ],
+      "rest_notes": "~1 min orientativo entre series; prioridad técnica y concentración.",
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1",
+          "items": [
+            {
+              "exercise_id": "kb_squat",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "1",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 1,
+              "duration_seconds": 60,
+              "track_metric": "max_reps_1min"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2",
+          "items": [
+            {
+              "exercise_id": "kb_deadlift",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "1",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 1,
+              "duration_seconds": 60,
+              "track_metric": "max_reps_1min"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Práctica de técnica",
+          "format": "practice",
+          "notes": "5-10 min por ejercicio con foco en técnica (KB ligera si hay varias).",
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "duration_minutes": [
+                5,
+                10
+              ]
+            },
+            {
+              "exercise_id": "kb_clean",
+              "duration_minutes": [
+                5,
+                10
+              ]
+            },
+            {
+              "exercise_id": "kb_press",
+              "duration_minutes": [
+                5,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4",
+          "items": [
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 3,
+              "reps": "8",
+              "notes": "8 por lado sin descanso si usas 1 KB."
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "1",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 1,
+              "duration_seconds": 60,
+              "track_metric": "max_reps_1min"
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "TGU -> medio levantamiento turco (o sin peso / vaso de agua).",
+          "1 min de swings -> 2 rondas de 30 s."
+        ],
+        "harder": [
+          "Doblar volumen: swings 4x20 y TGU 5x2 por lado."
+        ]
+      }
+    },
+    {
+      "week": 2,
+      "block": "fundamentos",
+      "source_pages": [
+        220,
+        221
+      ],
+      "rest_notes": "Misma estructura que semana 1 con más volumen en swings y TGU.",
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1",
+          "items": [
+            {
+              "exercise_id": "kb_suitcase_deadlift",
+              "sets": 3,
+              "reps": "8",
+              "notes": "8 por lado sin descanso si usas 1 KB."
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "2",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 1,
+              "duration_seconds": 60,
+              "track_metric": "max_reps_1min"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2",
+          "items": [
+            {
+              "exercise_id": "kb_squat",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "2",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 1,
+              "duration_seconds": 60,
+              "track_metric": "max_reps_1min"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Práctica de técnica",
+          "format": "practice",
+          "items": [
+            {
+              "exercise_id": "kb_clean",
+              "duration_minutes": [
+                5,
+                10
+              ]
+            },
+            {
+              "exercise_id": "kb_press",
+              "duration_minutes": [
+                5,
+                10
+              ]
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "duration_minutes": [
+                5,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4",
+          "items": [
+            {
+              "exercise_id": "kb_sumo_deadlift",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "2",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 1,
+              "duration_seconds": 60,
+              "track_metric": "max_reps_1min"
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "TGU -> medio levantamiento turco (o sin peso).",
+          "1 min swings -> 2x30 s."
+        ],
+        "harder": [
+          "TGU muy lento con pausa de 2 s en cada transición.",
+          "Doblar volumen: swings 4x30 y TGU 5x4 por lado."
+        ]
+      }
+    },
+    {
+      "week": 3,
+      "block": "fuerza",
+      "source_pages": [
+        223,
+        224,
+        225,
+        226
+      ],
+      "rest_notes": "1 min entre series del mismo ejercicio, 2 min entre ejercicios.",
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1",
+          "items": [
+            {
+              "exercise_id": "kb_clean_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_row",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 3,
+              "reps": "3",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "sets": 4,
+              "reps": "10",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_bottom_up_push_up",
+              "sets": 3,
+              "reps": "8-10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2",
+          "items": [
+            {
+              "exercise_id": "kb_squat",
+              "sets": 5,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_lunge",
+              "sets": 5,
+              "reps": "10",
+              "notes": "5 por pierna; alternar agarres."
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 3,
+              "reps": "8"
+            },
+            {
+              "exercise_id": "kb_swing",
+              "sets": 4,
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_pistol_squat",
+              "sets": 3,
+              "reps": "2",
+              "per_side": true,
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3",
+          "items": [
+            {
+              "exercise_id": "kb_floor_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_renegade_row",
+              "sets": 4,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_high_windmill",
+              "sets": 4,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "sets": 4,
+              "reps": "10",
+              "per_side": true
+            },
+            {
+              "exercise_id": "pull_up",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "2 prono + 2 supino; sin barra sustituir por kb_row.",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4",
+          "items": [
+            {
+              "exercise_id": "kb_deadlift",
+              "sets": 5,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_single_leg_deadlift",
+              "sets": 5,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "3",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_lunge",
+              "sets": 4,
+              "reps": "10",
+              "notes": "5 por lado",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "General: practicar sin peso; si >1h en los 4 ejercicios KB, omitir finalizador corporal.",
+          "D1: press/clean a 2 manos; TGU -> medio TGU; flexión sobre cuerpo KB o rodillas.",
+          "D2: apoyo mano opuesta en squat rack; pistol con apoyo en marco de puerta.",
+          "D3: renegade row -> row normal; windmill bajo o sin peso; dominada asistida con silla.",
+          "D4: deadlift 1 pierna sin peso."
+        ],
+        "harder": [
+          "General: usar 2 KB iguales si haces >8-10 reps fácil; añadir banda elástica.",
+          "D2: al menos 1 serie de pistol con KB.",
+          "D3: al menos 1 serie de windmill doble; renegade row -> con flexión."
+        ]
+      }
+    },
+    {
+      "week": 4,
+      "block": "fuerza",
+      "source_pages": [
+        227
+      ],
+      "rest_notes": "Mismas notas y reglas de escalado que Semana 3.",
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1",
+          "items": [
+            {
+              "exercise_id": "kb_high_windmill",
+              "sets": 5,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_row",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_russian_twist",
+              "sets": 5,
+              "reps": "12",
+              "notes": "6 por lado"
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "sets": 4,
+              "reps": "12",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_bottom_up_push_up",
+              "sets": 3,
+              "reps": "8-10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2",
+          "items": [
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "sets": 5,
+              "reps": "2",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_lunge",
+              "sets": 5,
+              "reps": "10",
+              "notes": "5 por pierna"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 5,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_russian_twist",
+              "sets": 5,
+              "reps": "12",
+              "notes": "6 por lado"
+            },
+            {
+              "exercise_id": "kb_pistol_squat",
+              "sets": 4,
+              "reps": "2",
+              "per_side": true,
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3",
+          "items": [
+            {
+              "exercise_id": "kb_floor_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_renegade_row",
+              "sets": 5,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_high_windmill",
+              "sets": 5,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_press",
+              "sets": 5,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "pull_up",
+              "sets": 4,
+              "reps": "8-10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4",
+          "items": [
+            {
+              "exercise_id": "kb_sumo_deadlift",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_suitcase_deadlift",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_lateral_lunge",
+              "sets": 3,
+              "reps": "10",
+              "notes": "5 por lado"
+            },
+            {
+              "exercise_id": "kb_pistol_squat",
+              "sets": 4,
+              "reps": "2",
+              "per_side": true,
+              "is_bodyweight_finisher": true
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "Aplican mismas simplificaciones que Semana 3."
+        ],
+        "harder": [
+          "Aplican mismas progresiones (2 KB, bandas, pistol con KB, windmill doble, renegade row con flexión) que Semana 3."
+        ]
+      }
+    },
+    {
+      "week": 5,
+      "block": "potencia",
+      "source_pages": [
+        229,
+        230
+      ],
+      "rest_notes": "1 min entre series, 2 min entre ejercicios.",
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1 — Potencia A",
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "sets": 3,
+              "reps": "10",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_dead_clean",
+              "sets": 3,
+              "reps": "8"
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "clap_push_up",
+              "sets": 4,
+              "reps": "10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2 — Potencia B",
+          "items": [
+            {
+              "exercise_id": "kb_jump_squat",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_deadlift_high_pull",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_lateral_lunge",
+              "sets": 3,
+              "reps": "10",
+              "notes": "5 por lado"
+            },
+            {
+              "exercise_id": "jump_lunge",
+              "sets": 4,
+              "reps": "20",
+              "notes": "10 por pierna",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Potencia C",
+          "items": [
+            {
+              "exercise_id": "kb_dead_clean",
+              "sets": 3,
+              "reps": "8",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_push_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_dead_snatch",
+              "sets": 3,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_burpee_clean_press",
+              "sets": 3,
+              "reps": "8",
+              "per_side": true
+            },
+            {
+              "exercise_id": "clap_push_up",
+              "sets": 4,
+              "reps": "10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4 — Potencia D",
+          "items": [
+            {
+              "exercise_id": "kb_power_swing",
+              "sets": 4,
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_russian_twist",
+              "sets": 5,
+              "reps": "12",
+              "notes": "6 por lado"
+            },
+            {
+              "exercise_id": "kb_clean_push_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "jump_lunge",
+              "sets": 4,
+              "reps": "20",
+              "notes": "10 por pierna",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "General: practicar sin peso si no sale algún ejercicio; si los 4 ejercicios KB llevan >1h, omitir el corporal final.",
+          "Día 1: sustituir snatch por high pull; flexión con palmada en rodillas o pared.",
+          "Día 2: squat con salto sin kettlebell; squat en rack sujetando con ambas manos al pecho.",
+          "Día 3: burpee&clean&press -> solo burpee."
+        ],
+        "harder": [
+          "General: añadir repeticiones extra si se completa fácil; usar 2 kettlebells iguales en los ejercicios aplicables."
+        ]
+      }
+    },
+    {
+      "week": 6,
+      "block": "potencia",
+      "source_pages": [
+        229,
+        230
+      ],
+      "rest_notes": "Misma plantilla que Semana 5; buscar más velocidad/repeticiones/peso.",
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1 — Potencia A",
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "sets": 3,
+              "reps": "10",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_dead_clean",
+              "sets": 3,
+              "reps": "8"
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "clap_push_up",
+              "sets": 4,
+              "reps": "10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2 — Potencia B",
+          "items": [
+            {
+              "exercise_id": "kb_jump_squat",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_deadlift_high_pull",
+              "sets": 4,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_lateral_lunge",
+              "sets": 3,
+              "reps": "10",
+              "notes": "5 por lado"
+            },
+            {
+              "exercise_id": "jump_lunge",
+              "sets": 4,
+              "reps": "20",
+              "notes": "10 por pierna",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Potencia C",
+          "items": [
+            {
+              "exercise_id": "kb_dead_clean",
+              "sets": 3,
+              "reps": "8",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_push_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_dead_snatch",
+              "sets": 3,
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_burpee_clean_press",
+              "sets": 3,
+              "reps": "8",
+              "per_side": true
+            },
+            {
+              "exercise_id": "clap_push_up",
+              "sets": 4,
+              "reps": "10",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4 — Potencia D",
+          "items": [
+            {
+              "exercise_id": "kb_power_swing",
+              "sets": 4,
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_russian_twist",
+              "sets": 5,
+              "reps": "12",
+              "notes": "6 por lado"
+            },
+            {
+              "exercise_id": "kb_clean_push_press",
+              "sets": 5,
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "sets": 3,
+              "reps": "10"
+            },
+            {
+              "exercise_id": "jump_lunge",
+              "sets": 4,
+              "reps": "20",
+              "notes": "10 por pierna",
+              "is_bodyweight_finisher": true
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "General: practicar sin peso si no sale algún ejercicio; si los 4 ejercicios KB llevan >1h, omitir el corporal final.",
+          "Día 1: sustituir snatch por high pull; flexión con palmada en rodillas o pared.",
+          "Día 2: squat con salto sin kettlebell; squat en rack sujetando con ambas manos al pecho.",
+          "Día 3: burpee&clean&press -> solo burpee."
+        ],
+        "harder": [
+          "General: añadir repeticiones extra si se completa fácil; usar 2 kettlebells iguales en los ejercicios aplicables."
+        ]
+      }
+    },
+    {
+      "week": 7,
+      "block": "acondicionamiento",
+      "source_pages": [
+        236,
+        237,
+        238
+      ],
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1 — Intervalos A",
+          "format": "intervals",
+          "items": [
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "duration_seconds": 300,
+              "per_side": true,
+              "notes": "5 min alternando lados tras cada rep; minimizar descansos."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 240,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "duration_seconds": 240,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "burpee",
+              "duration_seconds": 240,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "track_metric": "total_reps_burpees"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2 — Intervalos B",
+          "format": "intervals",
+          "items": [
+            {
+              "exercise_id": "kb_swing",
+              "duration_seconds": 360,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "A dos manos."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "duration_seconds": 360,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "duration_seconds": 360,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Rondas por tiempo",
+          "format": "rounds_time",
+          "rounds": 4,
+          "rest_seconds_between_sides_or_rounds": 30,
+          "notes": "Hacer todos los ejercicios por un lado sin soltar la KB; descansar 30 s entre cambios de mano y rondas.",
+          "items": [
+            {
+              "exercise_id": "kb_high_pull",
+              "duration_seconds": 30
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "duration_seconds": 30
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 30
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "duration_seconds": 30
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4 — Rondas por repeticiones",
+          "format": "rounds_reps",
+          "rounds": 4,
+          "rest_seconds_between_sides_or_rounds": 30,
+          "notes": "Completar reps sin posar la KB salvo al cambiar de mano. El TGU inicia desde arriba tras el clean&press (bajar y subir).",
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "reps": "3"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "reps": "1"
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "Días 1 y 2: 20 s on / 40 s off.",
+          "Día 3: 20 s por ejercicio con 10 s descanso entre ejercicios; 1 min entre rondas.",
+          "Día 4: 10 s descanso entre ejercicios dentro de la ronda; 1 min entre rondas."
+        ],
+        "harder": [
+          "Días 1 y 2: 40 s on / 20 s off.",
+          "Días 3 y 4: cambiar de mano sin posar la KB y descansar solo 30 s entre rondas completas."
+        ]
+      }
+    },
+    {
+      "week": 8,
+      "block": "acondicionamiento",
+      "source_pages": [
+        236,
+        237,
+        238
+      ],
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1 — Intervalos A",
+          "format": "intervals",
+          "items": [
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "duration_seconds": 300,
+              "per_side": true,
+              "notes": "5 min alternando lados tras cada rep; minimizar descansos."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 240,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "duration_seconds": 240,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "burpee",
+              "duration_seconds": 240,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "track_metric": "total_reps_burpees"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2 — Intervalos B",
+          "format": "intervals",
+          "items": [
+            {
+              "exercise_id": "kb_swing",
+              "duration_seconds": 360,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "A dos manos."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "duration_seconds": 360,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "duration_seconds": 360,
+              "work_seconds": 30,
+              "rest_seconds": 30,
+              "notes": "Cambiar de mano cada ciclo."
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Rondas por tiempo",
+          "format": "rounds_time",
+          "rounds": 4,
+          "rest_seconds_between_sides_or_rounds": 30,
+          "notes": "Hacer todos los ejercicios por un lado sin soltar la KB; descansar 30 s entre cambios de mano y rondas.",
+          "items": [
+            {
+              "exercise_id": "kb_high_pull",
+              "duration_seconds": 30
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "duration_seconds": 30
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 30
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "duration_seconds": 30
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4 — Rondas por repeticiones",
+          "format": "rounds_reps",
+          "rounds": 4,
+          "rest_seconds_between_sides_or_rounds": 30,
+          "notes": "Completar reps sin posar la KB salvo al cambiar de mano. El TGU inicia desde arriba tras el clean&press (bajar y subir).",
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "reps": "3"
+            },
+            {
+              "exercise_id": "kb_turkish_get_up",
+              "reps": "1"
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "Días 1 y 2: 20 s on / 40 s off.",
+          "Día 3: 20 s por ejercicio con 10 s descanso entre ejercicios; 1 min entre rondas.",
+          "Día 4: 10 s descanso entre ejercicios dentro de la ronda; 1 min entre rondas."
+        ],
+        "harder": [
+          "Días 1 y 2: 40 s on / 20 s off.",
+          "Días 3 y 4: cambiar de mano sin posar la KB y descansar solo 30 s entre rondas completas."
+        ]
+      }
+    },
+    {
+      "week": 9,
+      "block": "acondicionamiento",
+      "source_pages": [
+        239,
+        240,
+        241
+      ],
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1 — 3 Rondas por tiempo",
+          "format": "rounds_time",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 60,
+          "notes": "Sin descanso entre ejercicios ni cambio de mano.",
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 30,
+              "per_side": true
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2 — 3 Rondas por tiempo",
+          "format": "rounds_time",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_push_press",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "burpee",
+              "duration_seconds": 60,
+              "track_metric": "total_reps_burpees_3rounds"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "duration_seconds": 30,
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_row",
+              "duration_seconds": 30,
+              "per_side": true
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — 3 bloques AMRAP 5 min",
+          "format": "amrap_blocks",
+          "blocks": [
+            {
+              "duration_minutes": 5,
+              "track_metric": "rounds_block_1",
+              "items": [
+                {
+                  "exercise_id": "kb_clean_press",
+                  "reps": "5"
+                },
+                {
+                  "exercise_id": "kb_row",
+                  "reps": "5"
+                }
+              ]
+            },
+            {
+              "rest_seconds": 120
+            },
+            {
+              "duration_minutes": 5,
+              "track_metric": "rounds_block_2",
+              "items": [
+                {
+                  "exercise_id": "kb_squat",
+                  "reps": "5"
+                },
+                {
+                  "exercise_id": "kb_russian_twist",
+                  "reps": "5"
+                }
+              ]
+            },
+            {
+              "rest_seconds": 120
+            },
+            {
+              "duration_minutes": 5,
+              "track_metric": "rounds_block_3",
+              "items": [
+                {
+                  "exercise_id": "kb_renegade_row",
+                  "reps": "5",
+                  "per_side": true
+                },
+                {
+                  "exercise_id": "kb_swing",
+                  "reps": "15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4 — Tabata mixto + finisher",
+          "format": "tabata_plus",
+          "items": [
+            {
+              "type": "tabata",
+              "work_seconds": 20,
+              "rest_seconds": 10,
+              "rounds": [
+                {
+                  "r": 1,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 2,
+                  "exercise_id": "kb_snatch",
+                  "side": "left"
+                },
+                {
+                  "r": 3,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 4,
+                  "exercise_id": "kb_snatch",
+                  "side": "right"
+                },
+                {
+                  "r": 5,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 6,
+                  "exercise_id": "kb_snatch",
+                  "side": "left"
+                },
+                {
+                  "r": 7,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 8,
+                  "exercise_id": "kb_snatch",
+                  "side": "right"
+                }
+              ]
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "duration_seconds": 60,
+              "notes": "30 s por lado"
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_single_leg_deadlift",
+              "duration_seconds": 120,
+              "notes": "1 min por pierna"
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_around_the_world",
+              "duration_seconds": 120,
+              "notes": "1 min por sentido"
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "General: añadir descansos dentro de rondas o ampliar descansos.",
+          "D1-D2: 20 s por lado + 20 s descanso; snatch -> high pull; swing 1 mano -> 2 manos."
+        ],
+        "harder": [
+          "General: reducir descansos a la mitad (excepto en Tabata)."
+        ]
+      }
+    },
+    {
+      "week": 10,
+      "block": "acondicionamiento",
+      "source_pages": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247
+      ],
+      "days": [
+        {
+          "day": 1,
+          "name": "Día 1 — Escalera Clean-Press-Squat + Tabata Power Swing",
+          "format": "ladder_plus_tabata",
+          "items": [
+            {
+              "type": "ladder",
+              "exercise_id": "kb_clean_press_squat",
+              "duration_minutes": 10,
+              "rest_seconds": 20,
+              "protocol": "Subir Clean (1-1-1, 2-1-1, 3-1-1...) hasta fallo técnico -> cambiar lado; luego subir Press (1-1-1, 1-2-1...); luego subir Squat (1-1-1, 1-1-2...). Repetir hasta 10 min."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "type": "tabata",
+              "exercise_id": "kb_power_swing",
+              "work_seconds": 20,
+              "rest_seconds": 10,
+              "rounds": 8
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Día 2 — Complejos por rondas",
+          "format": "rounds_reps",
+          "items": [
+            {
+              "rounds": 5,
+              "rest_between_rounds_seconds": 30,
+              "notes": "Con 1 KB hacer todos por un lado sin soltarla y luego por el otro = 1 ronda.",
+              "items": [
+                {
+                  "exercise_id": "kb_clean",
+                  "reps": "4"
+                },
+                {
+                  "exercise_id": "kb_press",
+                  "reps": "2"
+                },
+                {
+                  "exercise_id": "kb_rack_squat",
+                  "reps": "6"
+                }
+              ]
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "rounds": 3,
+              "rest_between_rounds_seconds": 30,
+              "items": [
+                {
+                  "exercise_id": "kb_thruster",
+                  "reps": "5"
+                },
+                {
+                  "exercise_id": "kb_suitcase_deadlift",
+                  "reps": "8"
+                },
+                {
+                  "exercise_id": "kb_renegade_row",
+                  "reps": "4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Día 3 — Rondas + Pirámide Swing & Thruster",
+          "format": "rounds_plus_pyramid",
+          "items": [
+            {
+              "rounds": 3,
+              "rest_between_rounds_seconds": 30,
+              "items": [
+                {
+                  "exercise_id": "kb_burpee_clean_press",
+                  "reps": "5",
+                  "per_side": true
+                },
+                {
+                  "exercise_id": "kb_sumo_deadlift",
+                  "reps": "5"
+                },
+                {
+                  "exercise_id": "kb_atw_figure_eight",
+                  "duration_seconds": 60
+                }
+              ]
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "type": "pyramid",
+              "duration_minutes": 5,
+              "exercises": [
+                "kb_swing",
+                "kb_thruster"
+              ],
+              "protocol": "Subir de 2 en 2 (2-2 desc 2s, 4-4 desc 4s, 6-6 desc 6s...) hasta máximo técnico y bajar de 2 en 2. Si sobra tiempo volver a subir."
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Día 4 — Tabata mixto + finisher",
+          "format": "tabata_plus",
+          "items": [
+            {
+              "type": "tabata",
+              "work_seconds": 20,
+              "rest_seconds": 10,
+              "rounds": [
+                {
+                  "r": 1,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 2,
+                  "exercise_id": "kb_snatch",
+                  "side": "left"
+                },
+                {
+                  "r": 3,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 4,
+                  "exercise_id": "kb_snatch",
+                  "side": "right"
+                },
+                {
+                  "r": 5,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 6,
+                  "exercise_id": "kb_snatch",
+                  "side": "left"
+                },
+                {
+                  "r": 7,
+                  "exercise_id": "kb_swing"
+                },
+                {
+                  "r": 8,
+                  "exercise_id": "kb_snatch",
+                  "side": "right"
+                }
+              ]
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "duration_seconds": 60,
+              "notes": "30 s/lado; con 2 KB: 20 s on / 20 s off / 20 s on."
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_single_leg_deadlift",
+              "duration_seconds": 120,
+              "notes": "1 min por lado"
+            },
+            {
+              "rest_seconds": 60
+            },
+            {
+              "exercise_id": "kb_around_the_world",
+              "duration_seconds": 120,
+              "notes": "1 min por lado sin posar la KB"
+            }
+          ]
+        }
+      ],
+      "scaling": {
+        "easier": [
+          "D1: descansar 10 s entre peldaños de escalera.",
+          "D2: descansar 30 s entre cambios de mano; apoyo mano opuesta en squat rack; renegade row -> row."
+        ],
+        "harder": [
+          "D2: renegade row -> renegade row con flexión.",
+          "D3: swings y thrusters con 2 kettlebells."
+        ]
+      }
+    }
+  ],
+  "deload": {
+    "when": "Tras completar las 10 semanas.",
+    "duration_weeks": 1,
+    "protocol": "Descanso activo practicando movimientos difíciles sin fatiga ni tiempos/series obligatorios.",
+    "source_pages": [
+      248
+    ]
+  },
+  "fire_tests": [
+    {
+      "id": "test_aprendiz",
+      "level": 1,
+      "name": "Test de Aprendiz",
+      "frequency": "Cada 4 semanas y al final del programa (solo repetir hasta superarlo).",
+      "exercise_id": "kb_swing",
+      "goal": "100 swings en 5 minutos (2 manos o alternando; se puede posar la KB y descansar).",
+      "min_weight_kg": {
+        "hombre": 16,
+        "mujer": 8
+      },
+      "metric": "total_swings_in_5min",
+      "source_pages": [
+        275
+      ]
+    },
+    {
+      "id": "test_maestro",
+      "level": 2,
+      "name": "Test de Maestro (base RKC)",
+      "exercise_id": "kb_snatch",
+      "goal": "100 snatches en 5 minutos (cambios de mano libres; se puede descansar y posar).",
+      "criteria": [
+        "Bloquear completamente el codo arriba en cada repetición.",
+        "Pausa breve completamente detenido en posición final.",
+        "Impulso con la cadera (no terminar con press)."
+      ],
+      "recommended_style": "Descenso Girevoy para proteger las manos.",
+      "official_weights_kg": {
+        "hombre": {
+          "hasta_50": {
+            "<=68kg": 20,
+            "69-75kg": 22,
+            ">75kg": 24
+          },
+          "mayor_50": {
+            "<=68kg": 18,
+            "69-75kg": 20,
+            ">75kg": 22
+          }
+        },
+        "mujer": {
+          "hasta_50": {
+            "<=52kg": 12,
+            "52-61kg": 14,
+            ">61kg": 16
+          },
+          "mayor_50": {
+            "<=52kg": 10,
+            "52-61kg": 12,
+            ">61kg": 14
+          }
+        }
+      },
+      "metric": "total_snatches_in_5min",
+      "source_pages": [
+        276,
+        277
+      ]
+    },
+    {
+      "id": "test_heroe",
+      "level": 3,
+      "name": "Test de Héroe",
+      "goal": "Superar AMBAS pruebas.",
+      "parts": [
+        {
+          "part": 1,
+          "exercise_id": "pull_up",
+          "goal": "1 dominada prono estricta sin kipping (barbilla sobre barra) con la KB oficial del Test de Maestro colgada del pie (hombres) o peso corporal (mujeres)."
+        },
+        {
+          "part": 2,
+          "exercise_id": "kb_clean_press",
+          "goal": "1 clean&press por cada lado con ~1/2 del peso corporal (hombres) o ~1/4 (mujeres).",
+          "official_weights_kg": {
+            "hombre": {
+              "hasta_50": {
+                "<=53kg": 24,
+                "53-60kg": 28,
+                "61-68kg": 31,
+                "69-76kg": 36,
+                "77-84kg": 40,
+                "85-92kg": 44,
+                ">94kg": 48
+              },
+              "mayor_50": {
+                "<=53kg": 20,
+                "53-60kg": 24,
+                "61-68kg": 28,
+                "69-76kg": 31,
+                "77-84kg": 31,
+                "85-92kg": 36,
+                ">94kg": 36
+              }
+            },
+            "mujer": {
+              "hasta_50": {
+                "<=53kg": 12,
+                "53-71kg": 16,
+                "72-88kg": 20,
+                ">89kg": 24
+              },
+              "mayor_50": {
+                "<=53kg": 8,
+                "53-71kg": 12,
+                "72-88kg": 16,
+                ">89kg": 20
+              }
+            }
+          }
+        }
+      ],
+      "source_pages": [
+        278,
+        279
+      ]
+    }
+  ]
+}

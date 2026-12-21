@@ -1,0 +1,1604 @@
+{
+  "schema_version": "1.0",
+  "program_id": "barra_libre",
+  "name": "Barra Libre",
+  "source": "kupdf.net_338118235-barralibre-fitness-revolucionariopdf.pdf",
+  "author": "Fitness Revolucionario (Marcos Vázquez)",
+  "equipment_required": [
+    "barra_olimpica",
+    "discos",
+    "rack_o_jaula",
+    "banco",
+    "barra_dominadas",
+    "paralelas"
+  ],
+  "equipment_optional": [
+    "kettlebell",
+    "cuerda",
+    "magnesio",
+    "cinturon",
+    "correas",
+    "mancuernas"
+  ],
+  "strength_standards": {
+    "description": "Criterios mínimos (1RM respecto al peso corporal) para considerar superado el nivel novato.",
+    "novice_to_intermediate_1rm_ratios": {
+      "barbell_squat": 1.5,
+      "barbell_deadlift": 1.8,
+      "barbell_bench_press": 1.0,
+      "barbell_overhead_press": 0.75
+    },
+    "example_bodyweight_kg": 70,
+    "example_targets_kg": {
+      "barbell_squat": 105.0,
+      "barbell_deadlift": 126.0,
+      "barbell_bench_press": 70.0,
+      "barbell_overhead_press": 52.5
+    },
+    "comparison_table": [
+      {
+        "variable": "Complejidad del programa",
+        "novato": "Baja",
+        "intermedio": "Media"
+      },
+      {
+        "variable": "Velocidad de recuperación",
+        "novato": "Rápida",
+        "intermedio": "Media"
+      },
+      {
+        "variable": "Periodización",
+        "novato": "Lineal",
+        "intermedio": "Conjugada/Ondulante"
+      },
+      {
+        "variable": "Volumen necesario para progresar",
+        "novato": "Bajo",
+        "intermedio": "Medio"
+      },
+      {
+        "variable": "Frecuencia necesaria para progresar",
+        "novato": "Baja",
+        "intermedio": "Media"
+      }
+    ],
+    "source_pages": [
+      65,
+      66,
+      67,
+      68,
+      69
+    ]
+  },
+  "one_rm_estimation": {
+    "formulas": [
+      {
+        "name": "Epley",
+        "expression": "peso * repeticiones * 0.0333 + peso"
+      },
+      {
+        "name": "Brzycki",
+        "expression": "peso / (1.0278 - (0.0278 * repeticiones))"
+      }
+    ],
+    "test_protocol": [
+      {
+        "reps": 3,
+        "percent_1rm": 60
+      },
+      {
+        "reps": 2,
+        "percent_1rm": 70
+      },
+      {
+        "reps": 2,
+        "percent_1rm": 80
+      },
+      {
+        "reps": 1,
+        "percent_1rm": 90
+      },
+      {
+        "reps": 1,
+        "percent_1rm": 100
+      }
+    ],
+    "on_success": "Subir máximo 3-5% e intentar un levantamiento adicional.",
+    "on_failure": "Si no tenías 1RM real previo, probar 95%; si falla, usar 90%.",
+    "safety_note": "No probar 1RM en press de banca o sentadilla sin ayudante o jaula de potencia.",
+    "source_pages": [
+      198,
+      199
+    ]
+  },
+  "warmup_protocol": {
+    "description": "Series de calentamiento antes de las series de trabajo (referencia diario Barra Libre, pág. 250 / img_087.png).",
+    "example_scheme": [
+      {
+        "sets": 2,
+        "reps": 5,
+        "load_note": "barra vacía (20 kg)"
+      },
+      {
+        "sets": 1,
+        "reps": 5,
+        "load_note": "~40-50% del peso de trabajo"
+      },
+      {
+        "sets": 1,
+        "reps": 3,
+        "load_note": "~60-70% del peso de trabajo"
+      },
+      {
+        "sets": 1,
+        "reps": 2,
+        "load_note": "~80-85% del peso de trabajo"
+      }
+    ],
+    "source_pages": [
+      131,
+      132,
+      250
+    ]
+  },
+  "training_rules": {
+    "tempo_default": "Bajada controlada, subida tan rápida como sea posible (2-3 s/rep total). Notación 4 dígitos: excéntrica:pausa_abajo:concéntrica:pausa_arriba.",
+    "weekly_volume_reps_per_muscle_group": "30-50",
+    "min_rest_between_same_muscle_days": 2,
+    "session_duration_target_min": 60,
+    "deload_between_phases_percent": "50-60% de la semana anterior manteniendo mismas sesiones",
+    "full_break_frequency": "1 semana de descanso completo cada 4-6 meses",
+    "source_pages": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      70,
+      71
+    ]
+  },
+  "return_after_break_protocol": [
+    {
+      "absence": "< 2 semanas",
+      "action": "Repetir el último entrenamiento."
+    },
+    {
+      "absence": "2 semanas a 2 meses",
+      "action": "1 semana de descarga al 60-70% del 1RM."
+    },
+    {
+      "absence": "> 2 meses",
+      "action": "Si estabas en Fase II+, retomar Fase I hasta recuperar niveles de fuerza."
+    }
+  ],
+  "phases": [
+    {
+      "id": "bl_fase_1_fuerza",
+      "order": 1,
+      "name": "Fase I: Fuerza",
+      "type": "estructural",
+      "duration_weeks_default": 8,
+      "duration_weeks_range": [
+        8,
+        16
+      ],
+      "structure": "full_body_alternating_ab",
+      "periodization": "lineal",
+      "intermediate_alternative": "texas_method",
+      "source_pages": [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        211,
+        212
+      ],
+      "schedule_8_weeks": [
+        {
+          "week": 1,
+          "mon": "A",
+          "tue": null,
+          "wed": "B",
+          "thu": null,
+          "fri": "A",
+          "sat": "HIIT-1",
+          "sun": null
+        },
+        {
+          "week": 2,
+          "mon": "B",
+          "tue": null,
+          "wed": "A",
+          "thu": null,
+          "fri": "B",
+          "sat": "HIIT-2",
+          "sun": null
+        },
+        {
+          "week": 3,
+          "mon": "A",
+          "tue": null,
+          "wed": "B",
+          "thu": null,
+          "fri": "A",
+          "sat": "HIIT-3",
+          "sun": null
+        },
+        {
+          "week": 4,
+          "mon": "B",
+          "tue": null,
+          "wed": "A",
+          "thu": null,
+          "fri": "B",
+          "sat": "HIIT-4",
+          "sun": null
+        },
+        {
+          "week": 5,
+          "mon": "A",
+          "tue": null,
+          "wed": "B",
+          "thu": null,
+          "fri": "A",
+          "sat": "HIIT-1",
+          "sun": null
+        },
+        {
+          "week": 6,
+          "mon": "B",
+          "tue": null,
+          "wed": "A",
+          "thu": null,
+          "fri": "B",
+          "sat": "HIIT-2",
+          "sun": null
+        },
+        {
+          "week": 7,
+          "mon": "A",
+          "tue": null,
+          "wed": "B",
+          "thu": null,
+          "fri": "A",
+          "sat": "HIIT-3",
+          "sun": null
+        },
+        {
+          "week": 8,
+          "mon": "B",
+          "tue": null,
+          "wed": "A",
+          "thu": null,
+          "fri": "B",
+          "sat": "HIIT-4",
+          "sun": null
+        }
+      ],
+      "sessions": {
+        "A": {
+          "name": "Sesión A",
+          "type": "fuerza",
+          "default_rest_seconds": [
+            120,
+            180
+          ],
+          "exercises": [
+            {
+              "exercise_id": "barbell_squat",
+              "sets": 3,
+              "reps": "5",
+              "rest_seconds": 120
+            },
+            {
+              "exercise_id": "barbell_bench_press",
+              "sets": 3,
+              "reps": "5",
+              "rest_seconds": 120
+            },
+            {
+              "exercise_id": "barbell_deadlift",
+              "sets": 2,
+              "reps": "5",
+              "rest_seconds": 120,
+              "notes": "Solo 2 series por alto estrés al SNC."
+            },
+            {
+              "exercise_id": "pull_up",
+              "sets": 3,
+              "reps": "F",
+              "rest_seconds": 120,
+              "notes": "Al fallo; si >12 reps añadir lastre para estar en 8-10."
+            },
+            {
+              "exercise_id": "plank",
+              "sets": 2,
+              "duration_seconds": 120,
+              "rest_seconds": 90
+            }
+          ]
+        },
+        "B": {
+          "name": "Sesión B",
+          "type": "fuerza",
+          "default_rest_seconds": [
+            120,
+            180
+          ],
+          "exercises": [
+            {
+              "exercise_id": "barbell_squat",
+              "sets": 3,
+              "reps": "5",
+              "rest_seconds": 120
+            },
+            {
+              "exercise_id": "barbell_overhead_press",
+              "sets": 3,
+              "reps": "5",
+              "rest_seconds": 120
+            },
+            {
+              "exercise_id": "barbell_clean",
+              "sets": 5,
+              "reps": "3",
+              "rest_seconds": 120,
+              "notes": "5x3 para mantener foco técnico."
+            },
+            {
+              "exercise_id": "chin_up",
+              "sets": 3,
+              "reps": "F",
+              "rest_seconds": 120,
+              "notes": "Agarre supino al fallo; si >12 reps añadir lastre."
+            },
+            {
+              "exercise_id": "side_plank",
+              "sets": 2,
+              "duration_seconds": 60,
+              "per_side": true,
+              "rest_seconds": 60
+            }
+          ]
+        }
+      },
+      "hiit_sessions": [
+        {
+          "id": "HIIT-1",
+          "equipment": [
+            "peso_corporal",
+            "barra_dominadas",
+            "cuerda"
+          ],
+          "format": "3 rondas por tiempo",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "exercise_id": "pull_up",
+              "reps": "10",
+              "notes": "Si no salen seguidas, dividir en las menos tandas posibles."
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "20"
+            },
+            {
+              "exercise_id": "air_squat",
+              "reps": "30"
+            },
+            {
+              "exercise_id": "mountain_climber",
+              "reps": "40",
+              "notes": "20 por pierna"
+            },
+            {
+              "exercise_id": "jump_rope",
+              "reps": "50",
+              "notes": "Alternativa: 50 elevaciones de rodilla"
+            }
+          ]
+        },
+        {
+          "id": "HIIT-2",
+          "equipment": [
+            "peso_corporal"
+          ],
+          "format": "5 rondas por intervalo (1 min trabajo cada ejercicio)",
+          "rounds": 5,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "exercise_id": "air_squat",
+              "duration_seconds": 60
+            },
+            {
+              "exercise_id": "push_up",
+              "duration_seconds": 60
+            },
+            {
+              "exercise_id": "burpee",
+              "duration_seconds": 60
+            }
+          ]
+        },
+        {
+          "id": "HIIT-3",
+          "equipment": [
+            "kettlebell",
+            "peso_corporal"
+          ],
+          "format": "3 rondas con 1 min descanso entre rondas",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "exercise_id": "kb_thruster",
+              "reps": "10",
+              "notes": "Con 1 KB hacer por cada lado."
+            },
+            {
+              "exercise_id": "kb_swing",
+              "reps": "15"
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "20"
+            },
+            {
+              "exercise_id": "air_squat",
+              "reps": "30"
+            },
+            {
+              "exercise_id": "burpee",
+              "reps": "15"
+            },
+            {
+              "exercise_id": "kb_snatch",
+              "reps": "10",
+              "notes": "Con 1 KB hacer por cada lado."
+            }
+          ]
+        },
+        {
+          "id": "HIIT-4",
+          "equipment": [
+            "kettlebell",
+            "barra_dominadas",
+            "paralelas"
+          ],
+          "format": "3 rondas con 1 min descanso entre rondas",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "exercise_id": "kb_snatch",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_thruster",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_high_pull",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "pull_up",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_rack_squat",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "kb_one_arm_swing",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "burpee",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "kb_clean_press",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "dip",
+              "reps": "10"
+            }
+          ]
+        }
+      ],
+      "starting_weight_rules": {
+        "complete_beginner": "Empezar con barra vacía y subir 10-20 kg (sentadilla/peso muerto) o 5-10 kg (press banca/militar) hasta que baje la velocidad de la barra.",
+        "with_experience": "Estimar 5RM, restar 40% (x0.6) e ir subiendo conservadoramente hasta notar pérdida leve de velocidad."
+      },
+      "progression_rules": {
+        "model": "linear_per_session",
+        "increments_kg": {
+          "month_1": {
+            "barbell_squat": 5.0,
+            "barbell_deadlift": 5.0,
+            "barbell_bench_press": 2.5,
+            "barbell_overhead_press": 2.5,
+            "barbell_clean": 2.5
+          },
+          "month_2": {
+            "barbell_squat": 2.5,
+            "barbell_deadlift": 2.5,
+            "barbell_bench_press": 1.25,
+            "barbell_overhead_press": 1.25,
+            "barbell_clean": 1.25
+          }
+        },
+        "min_plate_increment_kg": 2.5,
+        "on_clean_completion": "Aumentar peso en la siguiente sesión según tabla.",
+        "on_slow_grind_completion": "Aumentar la mitad del incremento.",
+        "on_incomplete_reps": "Mantener el mismo peso en la siguiente sesión.",
+        "stall_trigger": "3 sesiones seguidas sin poder aumentar peso (sin completar todas las reps)."
+      },
+      "stall_protocol": [
+        "1. Verificar nutrición (±5% calorías objetivo; en definición subir ligeramente unos días).",
+        "2. Verificar descanso (7-8 h sueño y evitar cardio/WODs extra).",
+        "3. Revisar técnica (grabarse frontal y lateral) y movilidad.",
+        "4. Descargar 10% el peso de ese ejercicio y reducir incrementos a la mitad (en press, moverlo al inicio 1-2 sesiones).",
+        "5. Si llevas >2 meses continuos, hacer semana de descarga al 60% del 5RM.",
+        "6. Si ya descargaste y estás cerca de estándares intermedios, pasar a Fase II."
+      ],
+      "deload_protocol": {
+        "when": "Tras al menos 2 meses y antes de pasar a Fase II.",
+        "duration_weeks": 1,
+        "strength_load_percent": 60,
+        "hiit_replacement": "Cardio ligero 20-30 min",
+        "nutrition": "Calorías de mantenimiento"
+      },
+      "nutrition_ref": "barra_libre_nutrition_cycles (dieta inversa si procede + ciclos volumen/definición)",
+      "supplements": [
+        {
+          "name": "Proteína de suero (whey)",
+          "dose": "20-25 g (1 scoop)",
+          "timing": "post-entreno (descanso solo si falta proteína)"
+        },
+        {
+          "name": "Monohidrato de creatina",
+          "dose": "5 g",
+          "timing": "días de entrenamiento con el batido (sin fase de carga)"
+        }
+      ]
+    },
+    {
+      "id": "bl_fase_2_hipertrofia",
+      "order": 2,
+      "name": "Fase II: Hipertrofia",
+      "type": "estructural",
+      "duration_weeks_default": 8,
+      "duration_weeks_range": [
+        8,
+        16
+      ],
+      "structure": "upper_lower_split",
+      "periodization": "ondulante",
+      "source_pages": [
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "weekly_schedule_default": {
+        "mon": "torso_fuerza",
+        "tue": "pierna_fuerza",
+        "wed": null,
+        "thu": "torso_hipertrofia",
+        "fri": "pierna_hipertrofia",
+        "sat": "potencia_hiit",
+        "sun": null
+      },
+      "weekly_schedule_alt": {
+        "mon": "torso_fuerza",
+        "tue": "pierna_hipertrofia",
+        "wed": null,
+        "thu": "torso_hipertrofia",
+        "fri": "pierna_fuerza",
+        "sat": "potencia_hiit",
+        "sun": null
+      },
+      "sessions": {
+        "torso_fuerza": {
+          "name": "Torso Fuerza",
+          "type": "fuerza",
+          "default_rest_seconds": [
+            120,
+            180
+          ],
+          "exercises": [
+            {
+              "exercise_id": "barbell_bench_press",
+              "sets": 3,
+              "reps": "3-5"
+            },
+            {
+              "exercise_id": "barbell_overhead_press",
+              "sets": 3,
+              "reps": "3-5"
+            },
+            {
+              "exercise_id": "barbell_row",
+              "sets": 3,
+              "reps": "3-5"
+            },
+            {
+              "exercise_id": "barbell_javelin_press",
+              "sets": 3,
+              "reps": "3-5",
+              "per_side": true,
+              "notes": "Alternativa: mancuerna o kettlebell."
+            },
+            {
+              "exercise_id": "chin_up",
+              "sets": 3,
+              "reps": "5-8",
+              "notes": "Usar lastre si aplica."
+            },
+            {
+              "exercise_id": "dip",
+              "sets": 3,
+              "reps": "5-8",
+              "notes": "Usar lastre si aplica."
+            }
+          ],
+          "extra_exercise": {
+            "exercise_id": "barbell_shrug",
+            "sets": 2,
+            "reps": "8-10",
+            "condition": "Terminar sesión en <45 min con energía."
+          }
+        },
+        "pierna_fuerza": {
+          "name": "Pierna Fuerza",
+          "type": "fuerza",
+          "default_rest_seconds": [
+            120,
+            180
+          ],
+          "exercises": [
+            {
+              "exercise_id": "barbell_squat",
+              "sets": 3,
+              "reps": "3-5"
+            },
+            {
+              "exercise_id": "barbell_deadlift",
+              "sets": 3,
+              "reps": "3-5"
+            },
+            {
+              "exercise_id": "hanging_leg_raise",
+              "sets": 3,
+              "reps": "8-10"
+            },
+            {
+              "exercise_id": "barbell_sit_up",
+              "sets": 3,
+              "reps": "5"
+            }
+          ],
+          "extra_exercise": {
+            "exercise_id": "single_leg_squat",
+            "sets": 2,
+            "reps": "5",
+            "per_side": true,
+            "condition": "Terminar sesión en <45 min con energía."
+          }
+        },
+        "torso_hipertrofia": {
+          "name": "Torso Hipertrofia",
+          "type": "hipertrofia",
+          "default_rest_seconds": [
+            60,
+            120
+          ],
+          "exercises": [
+            {
+              "exercise_id": "barbell_overhead_press",
+              "sets": 4,
+              "reps": "8-10"
+            },
+            {
+              "exercise_id": "barbell_bench_press",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "Si banco regulable, inclinar las 2 últimas series."
+            },
+            {
+              "exercise_id": "pull_up",
+              "sets": 3,
+              "reps": "F"
+            },
+            {
+              "exercise_id": "clap_push_up",
+              "sets": 4,
+              "reps": "15",
+              "notes": "Si >15, añadir mochila con peso o elevar pies."
+            },
+            {
+              "exercise_id": "barbell_bicep_curl",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Alternativa: mancuernas (reps por lado)."
+            }
+          ],
+          "extra_exercise": {
+            "exercise_id": "barbell_reverse_curl",
+            "sets": 2,
+            "reps": "10-12",
+            "condition": "Terminar sesión en <45 min con energía."
+          }
+        },
+        "pierna_hipertrofia": {
+          "name": "Pierna Hipertrofia",
+          "type": "hipertrofia",
+          "default_rest_seconds": [
+            60,
+            120
+          ],
+          "exercises": [
+            {
+              "exercise_id": "barbell_front_squat",
+              "sets": 4,
+              "reps": "8-10"
+            },
+            {
+              "exercise_id": "barbell_romanian_deadlift",
+              "sets": 4,
+              "reps": "8-10"
+            },
+            {
+              "exercise_id": "barbell_lunge",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "Total por serie (4-5 por pierna)."
+            },
+            {
+              "exercise_id": "barbell_calf_raise",
+              "sets": 4,
+              "reps": "10-15"
+            },
+            {
+              "exercise_id": "barbell_roll_out",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Alternativa: rueda abdominal."
+            }
+          ],
+          "extra_exercise": {
+            "exercise_id": "barbell_unilateral_deadlift",
+            "sets": 2,
+            "reps": "6-8",
+            "per_side": true,
+            "condition": "Terminar sesión en <45 min con energía."
+          }
+        },
+        "potencia_hiit": {
+          "name": "Potencia + HIIT",
+          "type": "potencia_hiit",
+          "exercises": [
+            {
+              "exercise_id": "barbell_clean",
+              "sets": 5,
+              "reps": "3",
+              "rest_seconds": 180,
+              "notes": "Nota texto pág. 218 menciona 3x5; tabla pág. 216 indica 5x3. Descansar 3-5 min antes del HIIT."
+            }
+          ],
+          "hiit_rotation_ref": "hiit_sessions"
+        }
+      },
+      "hiit_sessions": [
+        {
+          "id": "F2-HIIT-1",
+          "equipment": [
+            "cuerda",
+            "peso_corporal",
+            "barra_dominadas"
+          ],
+          "format": "2 rondas por tiempo",
+          "rounds": 2,
+          "items": [
+            {
+              "exercise_id": "jump_rope",
+              "reps": "100",
+              "notes": "Alternativa: 100 zancadas o correr en el sitio"
+            },
+            {
+              "exercise_id": "air_squat",
+              "reps": "40"
+            },
+            {
+              "exercise_id": "crunches",
+              "reps": "30"
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "20",
+              "notes": "Pies elevados"
+            },
+            {
+              "exercise_id": "pull_up",
+              "reps": "10"
+            }
+          ]
+        },
+        {
+          "id": "F2-HIIT-2",
+          "equipment": [
+            "peso_corporal"
+          ],
+          "format": "3 rondas por tiempo",
+          "rounds": 3,
+          "items": [
+            {
+              "exercise_id": "bodyweight_lunge",
+              "reps": "40",
+              "notes": "20 por pierna"
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "30"
+            },
+            {
+              "exercise_id": "air_squat",
+              "reps": "30"
+            },
+            {
+              "exercise_id": "burpee",
+              "reps": "30"
+            }
+          ]
+        },
+        {
+          "id": "F2-HIIT-3",
+          "equipment": [
+            "kettlebell",
+            "barra_dominadas",
+            "cuerda"
+          ],
+          "format": "4 rondas con 1 min descanso entre rondas",
+          "rounds": 4,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "exercise_id": "kb_swing",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "knees_to_chest",
+              "reps": "15"
+            },
+            {
+              "exercise_id": "pull_up",
+              "reps": "10"
+            },
+            {
+              "exercise_id": "jump_rope",
+              "reps": "100"
+            },
+            {
+              "exercise_id": "kb_renegade_row",
+              "reps": "5",
+              "per_side": true
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "20"
+            }
+          ]
+        },
+        {
+          "id": "F2-HIIT-4",
+          "equipment": [
+            "kettlebell",
+            "peso_corporal"
+          ],
+          "format": "Repeticiones descendentes 15-9-6 por tiempo",
+          "rep_scheme": [
+            15,
+            9,
+            6
+          ],
+          "items": [
+            {
+              "exercise_id": "kb_thruster",
+              "reps": "15/9/6"
+            },
+            {
+              "exercise_id": "push_up",
+              "reps": "15/9/6"
+            },
+            {
+              "exercise_id": "kb_swing",
+              "reps": "15/9/6"
+            },
+            {
+              "exercise_id": "burpee",
+              "reps": "15/9/6"
+            }
+          ]
+        }
+      ],
+      "progression_rules": {
+        "model": "double_progression",
+        "strength_start": "3RM aproximado (rango 3-5 reps)",
+        "hypertrophy_start": "8RM aproximado (rango 8-10 / 10-12 / 10-15)",
+        "rule": "Mantener peso hasta completar el tope superior en todas las series (ej. 5,5,5). Al lograrlo, subir peso un ~5%.",
+        "example_evolution": [
+          "3,3,2",
+          "3,3,3",
+          "4,3,3",
+          "4,4,4",
+          "5,4,4",
+          "5,5,4",
+          "5,5,5 (+5% peso)"
+        ],
+        "fallback": "Si tras subir peso no alcanzas 3 reps en la primera serie (en fuerza), reducir ligeramente."
+      },
+      "deload_protocol": {
+        "when": "Si llevas ~2 meses sin descargar antes de iniciar Fase III.",
+        "duration_weeks": 1,
+        "strength_load_percent": 60,
+        "nutrition": "Dieta inversa hasta calorías de mantenimiento si venías de definición."
+      },
+      "supplements": [
+        {
+          "name": "Proteína de suero (whey)",
+          "dose": "20-25 g",
+          "timing": "post-entreno"
+        },
+        {
+          "name": "Monohidrato de creatina",
+          "dose": "5 g",
+          "timing": "días de entrenamiento"
+        }
+      ]
+    },
+    {
+      "id": "bl_fase_3_definicion_maxima",
+      "order": 3,
+      "name": "Fase III: Definición Máxima",
+      "type": "escultural",
+      "duration_weeks_default": 4,
+      "duration_weeks_max": 6,
+      "cooldown_months_between_runs": 10,
+      "structure": "full_body_ab_plus_complexes",
+      "source_pages": [
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "contraindications": [
+        "Preparación inmediata de competición deportiva de fuerza/rendimiento.",
+        "Nivel de masa muscular todavía insuficiente (alargar Fase II primero).",
+        "Metabolismo ralentizado tras dieta hipocalórica prolongada."
+      ],
+      "schedule_4_weeks": [
+        {
+          "week": 1,
+          "mon": "A",
+          "tue": null,
+          "wed": "B",
+          "thu": null,
+          "fri": "A",
+          "sat": "COM-1",
+          "sun": null
+        },
+        {
+          "week": 2,
+          "mon": "B",
+          "tue": null,
+          "wed": "A",
+          "thu": null,
+          "fri": "B",
+          "sat": "GUERR-1",
+          "sun": null
+        },
+        {
+          "week": 3,
+          "mon": "A",
+          "tue": null,
+          "wed": "B",
+          "thu": null,
+          "fri": "A",
+          "sat": "COM-2",
+          "sun": null
+        },
+        {
+          "week": 4,
+          "mon": "B",
+          "tue": null,
+          "wed": "A",
+          "thu": null,
+          "fri": "B",
+          "sat": "GUERR-2",
+          "sun": null
+        }
+      ],
+      "sessions": {
+        "A": {
+          "name": "Sesión A (Definición)",
+          "type": "fuerza_mantenimiento",
+          "exercises": [
+            {
+              "exercise_id": "barbell_deadlift",
+              "sets": 3,
+              "reps": "4-6"
+            },
+            {
+              "exercise_id": "barbell_bench_press",
+              "sets": 3,
+              "reps": "4-6",
+              "notes": "Alternar orden con press militar cada sesión."
+            },
+            {
+              "exercise_id": "barbell_overhead_press",
+              "sets": 3,
+              "reps": "4-6"
+            },
+            {
+              "exercise_id": "pull_up",
+              "sets": 4,
+              "reps": "F",
+              "notes": "Lastre si >10 reps; alternar prono y supino."
+            }
+          ],
+          "extra_exercise": {
+            "exercise_id": "barbell_sit_up",
+            "sets": 3,
+            "reps": "5",
+            "condition": "Terminar en <40 min con energía."
+          }
+        },
+        "B": {
+          "name": "Sesión B (Definición)",
+          "type": "fuerza_mantenimiento",
+          "exercises": [
+            {
+              "exercise_id": "barbell_squat",
+              "sets": 3,
+              "reps": "4-6"
+            },
+            {
+              "exercise_id": "barbell_row",
+              "sets": 3,
+              "reps": "4-6"
+            },
+            {
+              "exercise_id": "barbell_front_squat",
+              "sets": 3,
+              "reps": "4-6"
+            },
+            {
+              "exercise_id": "dip",
+              "sets": 4,
+              "reps": "F",
+              "notes": "Lastre si >10 reps."
+            }
+          ],
+          "extra_exercise": {
+            "exercise_id": "barbell_roll_out",
+            "sets": 3,
+            "reps": "10",
+            "condition": "Terminar en <40 min con energía."
+          }
+        }
+      },
+      "barbell_complexes": [
+        {
+          "id": "COM-1",
+          "rounds": 4,
+          "rest_between_rounds_seconds": 120,
+          "load_rule": "65-70% del 1RM del movimiento más débil (normalmente push press).",
+          "items": [
+            {
+              "exercise_id": "barbell_row",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "barbell_clean",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "barbell_front_squat",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "barbell_push_press",
+              "reps": "5"
+            },
+            {
+              "exercise_id": "barbell_squat",
+              "reps": "5"
+            }
+          ]
+        },
+        {
+          "id": "COM-2",
+          "rounds": 4,
+          "rest_between_rounds_seconds": 120,
+          "load_rule": "65-70% del 1RM del movimiento más débil (normalmente push press).",
+          "items": [
+            {
+              "exercise_id": "barbell_romanian_deadlift",
+              "reps": "6"
+            },
+            {
+              "exercise_id": "barbell_row",
+              "reps": "6"
+            },
+            {
+              "exercise_id": "barbell_clean",
+              "reps": "6"
+            },
+            {
+              "exercise_id": "barbell_push_press",
+              "reps": "6"
+            },
+            {
+              "exercise_id": "barbell_lunge",
+              "reps": "6",
+              "notes": "3 por pierna"
+            }
+          ]
+        }
+      ],
+      "warrior_sessions": [
+        {
+          "id": "GUERR-1",
+          "sequence": [
+            "COM-1",
+            "Descanso 3-5 min",
+            "light_cardio (20 min al 60% FCM)",
+            "Descanso 3-5 min",
+            "HIIT calistenia: 4 rondas"
+          ],
+          "calisthenics_hiit": {
+            "rounds": 4,
+            "items": [
+              {
+                "exercise_id": "air_squat",
+                "reps": "10"
+              },
+              {
+                "exercise_id": "push_up",
+                "reps": "10"
+              },
+              {
+                "exercise_id": "bodyweight_lunge",
+                "reps": "10",
+                "notes": "5 por pierna"
+              }
+            ]
+          }
+        },
+        {
+          "id": "GUERR-2",
+          "sequence": [
+            "COM-2",
+            "Descanso 3-5 min",
+            "light_cardio (20 min al 60% FCM)",
+            "Descanso 3-5 min",
+            "HIIT calistenia: 3 rondas"
+          ],
+          "calisthenics_hiit": {
+            "rounds": 3,
+            "items": [
+              {
+                "exercise_id": "burpee",
+                "reps": "10"
+              },
+              {
+                "exercise_id": "air_squat",
+                "reps": "10"
+              },
+              {
+                "exercise_id": "dip",
+                "reps": "10"
+              },
+              {
+                "exercise_id": "hanging_leg_raise",
+                "reps": "10"
+              }
+            ]
+          }
+        }
+      ],
+      "progression_rules": {
+        "model": "double_progression_maintenance",
+        "range": "3x4 hasta 3x6",
+        "note": "Mantener la fuerza durante el mes agresivo ya se considera éxito."
+      },
+      "nutrition_summary": {
+        "daily_calories_formula": "peso_kg * 22",
+        "weekly_refeed_day": "sábado (coincidiendo con complejos/guerrero)",
+        "refeed_calories": "+10-15% sobre mantenimiento con altos carbohidratos",
+        "intermittent_fasting_option": "16/8 opcional para mejorar adherencia"
+      },
+      "supplements": [
+        {
+          "name": "BCAA",
+          "dose": "4-6 g",
+          "timing": "30 min antes del entrenamiento (opcional)"
+        },
+        {
+          "name": "Cafeína",
+          "dose": "200 mg",
+          "timing": "30 min antes del entrenamiento"
+        },
+        {
+          "name": "Proteína de suero",
+          "dose": "PAUSAR (solo en día de recarga si hace falta)",
+          "timing": "recarga"
+        },
+        {
+          "name": "Creatina",
+          "dose": "PAUSAR durante toda la Fase III",
+          "timing": "pausa"
+        }
+      ]
+    },
+    {
+      "id": "bl_fase_4_ajustes",
+      "order": 4,
+      "name": "Fase IV: Ajustes",
+      "type": "escultural",
+      "duration_weeks_default": 4,
+      "duration_weeks_range": [
+        4,
+        8
+      ],
+      "structure": "density_plus_lagging_areas",
+      "periodization": "conjugada",
+      "source_pages": [
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247
+      ],
+      "weekly_schedule": {
+        "mon": "A (Densidad A + Retraso 1)",
+        "tue": "B (Densidad B Peso muerto + Retraso 2)",
+        "wed": null,
+        "thu": "A (Densidad A + Retraso 1)",
+        "fri": "B (Densidad B Sentadilla + Retraso 2)",
+        "sat": "light_cardio (opcional)",
+        "sun": null
+      },
+      "density_method": {
+        "definition": "densidad = volumen_total_repeticiones / tiempo_constante",
+        "starting_load": "8-10RM aproximado (~70-75% del 1RM)",
+        "rep_strategy": "Empezar con series de 5 reps e ir bajando a 4, 3, 2, 1 según fatiga; sin descanso entre pareja antagonista.",
+        "rest_between_blocks_seconds": [
+          180,
+          300
+        ],
+        "progression_rule": "Cuando el volumen total del bloque aumente un +20% respecto a la primera sesión, subir el peso un +5%.",
+        "example": "60 reps -> 62 -> 65 -> 68 -> 70 -> 72 (+20%) => subir peso +5%."
+      },
+      "sessions": {
+        "A": {
+          "name": "Sesión A (Densidad + Retraso Zona 1)",
+          "density_blocks": [
+            {
+              "duration_minutes": 10,
+              "pair": [
+                "barbell_overhead_press",
+                "pull_up"
+              ],
+              "notes": "Empuje vertical + tirón vertical."
+            },
+            {
+              "duration_minutes": 10,
+              "pair": [
+                "barbell_bench_press",
+                "inverted_row"
+              ],
+              "notes": "Empuje horizontal + tirón horizontal (ideal remo con otra barra)."
+            }
+          ],
+          "lagging_zone_template": {
+            "zone_slot": 1,
+            "exercises_count": "2-3",
+            "sets": 4,
+            "reps": "8-12"
+          }
+        },
+        "B": {
+          "name": "Sesión B (Densidad + Retraso Zona 2)",
+          "density_blocks": [
+            {
+              "duration_minutes": 5,
+              "alternating_single_exercise": [
+                "barbell_deadlift",
+                "barbell_squat"
+              ],
+              "notes": "Alternar peso muerto (martes) y sentadilla (viernes)."
+            },
+            {
+              "duration_minutes": 10,
+              "pair": [
+                "barbell_front_squat",
+                "kb_swing"
+              ],
+              "alt_second": "hanging_leg_raise"
+            }
+          ],
+          "lagging_zone_template": {
+            "zone_slot": 2,
+            "exercises_count": "2-3",
+            "sets": 4,
+            "reps": "8-12"
+          }
+        }
+      },
+      "lagging_zone_exercise_suggestions": {
+        "brazos_triceps": [
+          "dumbbell_overhead_tricep_ext",
+          "barbell_skull_crusher",
+          "close_grip_bench_press",
+          "dip"
+        ],
+        "brazos_biceps": [
+          "chin_up",
+          "barbell_bicep_curl"
+        ],
+        "antebrazos": [
+          "barbell_reverse_curl",
+          "kb_farmers_walk",
+          "towel_pull_up",
+          "barbell_unilateral_curl"
+        ],
+        "pecho": [
+          "dumbbell_fly",
+          "dip"
+        ],
+        "hombros": [
+          "dumbbell_lateral_raise",
+          "face_pull",
+          "barbell_javelin_press",
+          "kb_press"
+        ],
+        "cuello_trapecios": [
+          "barbell_shrug"
+        ],
+        "muslos_isquios": [
+          "barbell_squat",
+          "barbell_front_squat",
+          "barbell_lunge",
+          "barbell_romanian_deadlift"
+        ],
+        "pantorrillas": [
+          "barbell_calf_raise"
+        ]
+      },
+      "nutrition_summary": "10-15 días de dieta inversa si vienes de Fase III; luego superávit 10-15%.",
+      "supplements": [
+        {
+          "name": "Proteína de suero",
+          "dose": "20-25 g",
+          "timing": "post-entreno (+ descanso si falta)"
+        },
+        {
+          "name": "Monohidrato de creatina",
+          "dose": "0.1 g/kg peso corporal",
+          "timing": "diario incluyendo días de descanso (ej. 70 kg -> 7 g)"
+        }
+      ]
+    }
+  ],
+  "texas_method": {
+    "id": "bl_metodo_texas",
+    "name": "Método Texas (Anexo I — Reemplazo Fase I para Intermedios)",
+    "source_pages": [
+      260,
+      261,
+      262,
+      263,
+      264,
+      265
+    ],
+    "prerequisite": "Cumplir estándares de fuerza intermedios en todos los básicos; establecer 5RM inicial.",
+    "days": {
+      "day_1_volumen": {
+        "name": "Día 1 — Volumen (Alarma)",
+        "rest_seconds": 180,
+        "exercises": [
+          {
+            "exercise_id": "barbell_squat",
+            "sets": 5,
+            "reps": "5",
+            "load_rule": "90% del 5RM (si no completas, 80-85%)"
+          },
+          {
+            "exercise_id": "barbell_bench_press",
+            "sets": 5,
+            "reps": "5",
+            "load_rule": "90% del 5RM",
+            "alternates_weekly_with": "barbell_overhead_press"
+          },
+          {
+            "exercise_id": "barbell_deadlift",
+            "sets": 1,
+            "reps": "5",
+            "load_rule": "90% del 5RM"
+          },
+          {
+            "exercise_id": "pull_up",
+            "sets": 3,
+            "reps": "F",
+            "notes": "Lastre si >10 reps."
+          },
+          {
+            "exercise_id": "plank",
+            "sets": 2,
+            "duration_seconds": 120
+          }
+        ]
+      },
+      "day_2_recuperacion": {
+        "name": "Día 2 — Recuperación",
+        "rest_seconds": 120,
+        "exercises": [
+          {
+            "exercise_id": "barbell_squat",
+            "sets": 2,
+            "reps": "5",
+            "load_rule": "80% del peso usado en Día 1"
+          },
+          {
+            "exercise_id": "barbell_overhead_press",
+            "sets": 3,
+            "reps": "5",
+            "load_rule": "90% del peso usado la semana anterior",
+            "alternates_weekly_with": "barbell_bench_press"
+          },
+          {
+            "exercise_id": "dip",
+            "sets": 3,
+            "reps": "10-12"
+          },
+          {
+            "exercise_id": "hanging_leg_raise",
+            "sets": 3,
+            "reps": "8-10"
+          }
+        ]
+      },
+      "day_3_intensidad": {
+        "name": "Día 3 — Intensidad (Supercompensación)",
+        "rest_seconds": 180,
+        "exercises": [
+          {
+            "exercise_id": "barbell_squat",
+            "sets": 1,
+            "reps": "5",
+            "load_rule": "Buscar nuevo 5RM real"
+          },
+          {
+            "exercise_id": "barbell_bench_press",
+            "sets": 1,
+            "reps": "1/2/3 rotativo",
+            "load_rule": "Alternar 1RM, 2RM, 3RM cada viernes",
+            "alternates_weekly_with": "barbell_overhead_press"
+          },
+          {
+            "exercise_id": "barbell_clean",
+            "sets": 5,
+            "reps": "3",
+            "load_rule": "Progresión lineal si completas al menos 4 series"
+          },
+          {
+            "exercise_id": "chin_up",
+            "sets": 3,
+            "reps": "F"
+          }
+        ]
+      }
+    },
+    "rotation_6_weeks": [
+      {
+        "week": 1,
+        "d1_press": "barbell_bench_press 5x5",
+        "d3_press": "barbell_bench_press 1x1"
+      },
+      {
+        "week": 2,
+        "d1_press": "barbell_overhead_press 5x5",
+        "d3_press": "barbell_overhead_press 1x1"
+      },
+      {
+        "week": 3,
+        "d1_press": "barbell_bench_press 5x5",
+        "d3_press": "barbell_bench_press 1x2"
+      },
+      {
+        "week": 4,
+        "d1_press": "barbell_overhead_press 5x5",
+        "d3_press": "barbell_overhead_press 1x2"
+      },
+      {
+        "week": 5,
+        "d1_press": "barbell_bench_press 5x5",
+        "d3_press": "barbell_bench_press 1x3"
+      },
+      {
+        "week": 6,
+        "d1_press": "barbell_overhead_press 5x5",
+        "d3_press": "barbell_overhead_press 1x3"
+      }
+    ],
+    "stall_and_adjustments": {
+      "trigger": "2-3 viernes seguidos sin superar marcas.",
+      "early_stall": "Aumentar ligeramente peso del Día 1 o añadir 1 serie extra.",
+      "late_fatigue_stall": "Reducir ligeramente peso Día 1 o bajar a 4x5; en sentadilla viernes bajar de 5RM a 3RM.",
+      "deadlift_swap": "Si el peso muerto se estanca tras 5x5 sentadilla, mover peso muerto 1x5 al Día 3 y clean 5x3 al Día 1 (o alternar viernes)."
+    }
+  },
+  "rite_of_passage": {
+    "source_pages": [
+      256,
+      257
+    ],
+    "pillars": {
+      "comida": "Alimentos de verdad reconocibles por ancestros; evitar productos light y ultraprocesados; flexibilidad social sin culpa; disciplina en ciclos de déficit.",
+      "entrenamiento": "Fuerza 3-4 días/semana enfocada en movimientos principales + explosividad/HIIT + calistenia (flexiones y dominadas).",
+      "vida": "Confianza, autonomía, brújula interna, persistencia, disciplina y tolerancia al riesgo."
+    }
+  }
+}

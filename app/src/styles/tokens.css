@@ -1,0 +1,79 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: custom · v2.0.0 */
+:root {
+  color-scheme: light;
+
+  /* Surfaces (tinted warm stone, never pure #fff) */
+  --color-paper: oklch(96.4% 0.008 95);
+  --color-paper-2: oklch(93.2% 0.010 95);
+  --color-paper-3: oklch(89.5% 0.012 95);
+  --color-surface: oklch(98.4% 0.005 95);
+
+  /* Ink */
+  --color-ink: oklch(19% 0.014 235);
+  --color-ink-2: oklch(34% 0.014 235);
+  --color-muted: oklch(45% 0.012 235);
+  --color-field-border: oklch(54% 0.012 235);
+  --color-rule: oklch(84% 0.012 95);
+
+  /* Accent (athletic pine green) */
+  --color-accent: oklch(44% 0.13 155);
+  --color-accent-hover: oklch(38% 0.13 155);
+  --color-accent-soft: oklch(92% 0.035 155);
+  --color-accent-ink: oklch(98.5% 0.004 155);
+  --color-focus: oklch(46% 0.19 155);
+
+  /* Semantic */
+  --color-ok: oklch(44% 0.13 155);
+  --color-ok-soft: oklch(92% 0.035 155);
+  --color-warn: oklch(52% 0.14 75);
+  --color-warn-soft: oklch(93% 0.04 80);
+  --color-error: oklch(49% 0.17 25);
+  --color-error-soft: oklch(94% 0.04 25);
+  --color-backdrop: oklch(19% 0.014 235 / 0.45);
+  --color-shadow: oklch(20% 0.014 235 / 0.06);
+
+  /* Typography */
+  --font-display: 'Albert Sans', sans-serif;
+  --font-body: 'Hanken Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.32rem;
+  --text-2xl: 1.62rem;
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    "plan_revolucionario",
+    "barra_libre",
+    "efecto_kettlebell"
+  ],
+  "recommended_measurement_frequency": "Semanal (mismo día y hora, en ayunas, mismas condiciones). No fiarse de una sola semana; evaluar tendencia mensual.",
+  "metrics": [
+    {
+      "id": "weight_kg",
+      "label": "Peso corporal",
+      "unit": "kg",
+      "primary": false,
+      "note": "Indicador complementario; fluctúa por agua/glucógeno y ciclo menstrual."
+    },
+    {
+      "id": "body_fat_pct",
+      "label": "Porcentaje de grasa corporal",
+      "unit": "%",
+      "primary": true,
+      "note": "Indicador principal de composición corporal."
+    },
+    {
+      "id": "lean_mass_kg",
+      "label": "Masa magra",
+      "unit": "kg",
+      "calculated": true,
+      "formula": "weight_kg - (weight_kg * (body_fat_pct / 100))"
+    },
+    {
+      "id": "wrist_cm",
+      "label": "Muñeca no dominante",
+      "unit": "cm",
+      "source": "barra_libre",
+      "note": "Punto más delgado; base para Proporciones Divinas."
+    },
+    {
+      "id": "neck_cm",
+      "label": "Cuello",
+      "unit": "cm",
+      "source": "barra_libre"
+    },
+    {
+      "id": "shoulders_cm",
+      "label": "Hombros",
+      "unit": "cm",
+      "source": "barra_libre"
+    },
+    {
+      "id": "chest_cm",
+      "label": "Pecho",
+      "unit": "cm",
+      "source": "barra_libre"
+    },
+    {
+      "id": "bicep_left_cm",
+      "label": "Bíceps izquierdo (tensado)",
+      "unit": "cm",
+      "source": "both"
+    },
+    {
+      "id": "bicep_right_cm",
+      "label": "Bíceps derecho (tensado)",
+      "unit": "cm",
+      "source": "both"
+    },
+    {
+      "id": "waist_cm",
+      "label": "Cintura (a la altura del ombligo)",
+      "unit": "cm",
+      "source": "both"
+    },
+    {
+      "id": "hip_cm",
+      "label": "Cadera (zona más ancha)",
+      "unit": "cm",
+      "source": "plan_revolucionario"
+    },
+    {
+      "id": "thigh_left_cm",
+      "label": "Muslo izquierdo (punto medio, tensado)",
+      "unit": "cm",
+      "source": "both"
+    },
+    {
+      "id": "thigh_right_cm",
+      "label": "Muslo derecho (punto medio, tensado)",
+      "unit": "cm",
+      "source": "both"
+    },
+    {
+      "id": "knee_cm",
+      "label": "Rodilla",
+      "unit": "cm",
+      "source": "barra_libre"
+    },
+    {
+      "id": "calf_cm",
+      "label": "Pantorrilla (punto medio)",
+      "unit": "cm",
+      "source": "barra_libre"
+    },
+    {
+      "id": "progress_photos",
+      "label": "Fotos semanales de progreso",
+      "type": "image[]",
+      "note": "Misma luz, postura y distancia."
+    }
+  ],
+  "body_fat_estimation_methods": [
+    {
+      "id": "impedance",
+      "name": "Báscula de impedancia bioeléctrica",
+      "pros": "Rápida y fácil.",
+      "cons": "Muy variable según hidratación, comida y ciclo menstrual.",
+      "recommendation": "No es la opción principal recomendada."
+    },
+    {
+      "id": "caliper",
+      "name": "Plicómetro / Adipómetro (3 a 7 pliegues)",
+      "pros": "Barato, baja variabilidad, muestra distribución de grasa por zonas.",
+      "cons": "Requiere consistencia en técnica (vertical vs horizontal y punto exacto).",
+      "recommendation": "Método doméstico recomendado por ambos libros."
+    },
+    {
+      "id": "visual",
+      "name": "Estimación visual por comparación",
+      "pros": "Gratis y complementaria.",
+      "reference_images": {
+        "hombre_3_10": "raw/plan_revolucionario/images/image_2.jpeg",
+        "hombre_15_30": "raw/plan_revolucionario/images/image_3.jpeg",
+        "mujer_11_18": "raw/plan_revolucionario/images/image_4.jpeg",
+        "mujer_20_35": "raw/plan_revolucionario/images/image_5.jpeg",
+        "barra_libre_hombres_1": "raw/barra_libre/images/img_100.jpeg",
+        "barra_libre_hombres_2": "raw/barra_libre/images/img_101.jpeg"
+      }
+    },
+    {
+      "id": "advanced",
+      "name": "DEXA / Peso hidrostático",
+      "pros": "Máxima precisión en grasa y masa muscular.",
+      "cons": "Coste y acceso clínico."
+    }
+  ],
+  "divine_proportions": {
+    "source": "barra_libre",
+    "source_pages": [
+      236,
+      237,
+      238
+    ],
+    "golden_ratio": 1.61,
+    "when_to_measure": "Tras Fase III (bajo % grasa) para evitar distorsión en cintura/muslos.",
+    "ratios": [
+      {
+        "target": "bicep_cm",
+        "reference": "wrist_cm",
+        "multiplier_range": [
+          2.3,
+          2.5
+        ],
+        "formula": "bicep_cm / wrist_cm"
+      },
+      {
+        "target": "chest_cm",
+        "reference": "wrist_cm",
+        "multiplier_range": [
+          6.0,
+          6.5
+        ],
+        "formula": "chest_cm / wrist_cm"
+      },
+      {
+        "target": "shoulders_cm",
+        "reference": "waist_cm",
+        "multiplier_range": [
+          1.61,
+          1.61
+        ],
+        "formula": "shoulders_cm / waist_cm"
+      },
+      {
+        "target": "calf_cm",
+        "reference": "bicep_cm",
+        "multiplier_range": [
+          1.0,
+          1.0
+        ],
+        "formula": "calf_cm == bicep_cm"
+      },
+      {
+        "target": "neck_cm",
+        "reference": "calf_cm",
+        "multiplier_range": [
+          1.0,
+          1.0
+        ],
+        "formula": "neck_cm == calf_cm"
+      },
+      {
+        "target": "thigh_cm",
+        "reference": "knee_cm",
+        "multiplier_range": [
+          1.61,
+          1.75
+        ],
+        "formula": "thigh_cm / knee_cm"
+      }
+    ],
+    "selection_rule": "Elegir máximo 2 zonas retrasadas para Fase IV combinando ratios con espejo."
+  },
+  "diary_schemas": {
+    "workout_session_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "user_id": "string",
+        "program_id": "barra_libre | efecto_kettlebell | custom",
+        "phase_or_week_id": "string",
+        "session_template_id": "string",
+        "date": "YYYY-MM-DD",
+        "duration_minutes": "number",
+        "completed": "boolean",
+        "kb_level_achieved": "basico | basico_intermedio | intermedio | intermedio_avanzado | avanzado | null",
+        "hiit_time_seconds": "number | null",
+        "custom_metrics": "Record<string, number> (ej. max_reps_1min, total_reps_burpees, rounds_block_1)",
+        "notes": "string (molestias, energía, descansos)"
+      }
+    },
+    "workout_set_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "session_log_id": "string",
+        "exercise_id": "string (FK -> data/exercises.json)",
+        "set_type": "warmup | work | density_block | hiit_round",
+        "set_number": "number",
+        "weight_kg": "number | null",
+        "reps_completed": "number | null",
+        "duration_seconds": "number | null",
+        "side": "both | left | right | null",
+        "rest_seconds": "number | null",
+        "tempo_or_rpe_note": "string | null",
+        "completed_cleanly": "boolean"
+      }
+    },
+    "nutrition_daily_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "user_id": "string",
+        "date": "YYYY-MM-DD",
+        "plan_mode": "plan_r | plan_rx | lean_bulk | mantenimiento | dieta_inversa | definicion_maxima",
+        "day_type": "training | rest | refeed | diet_break | fasting",
+        "target_kcal": "number | null",
+        "actual_kcal": "number | null",
+        "protein_g": "number | null",
+        "carbs_g": "number | null",
+        "fat_g": "number | null",
+        "post_workout_carbs_g": "number | null",
+        "water_liters": "number | null",
+        "free_meal_used": "boolean",
+        "fasting_hours": "number | null",
+        "notes": "string | null"
+      }
+    },
+    "daily_habits_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "user_id": "string",
+        "date": "YYYY-MM-DD",
+        "habit_1_eat_slow_80": "boolean",
+        "habit_2_protein_every_meal": "boolean",
+        "habit_3_veggies_every_meal": "boolean",
+        "habit_4_healthy_fats_daily": "boolean",
+        "habit_5_starches_post_workout": "boolean",
+        "habit_6_exercise_30min": "boolean",
+        "habit_7_sleep_7_8h": "boolean",
+        "adherence_pct": "number (calculado: trues / 7 * 100; objetivo >=80%)"
+      }
+    },
+    "body_measurement_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "user_id": "string",
+        "date": "YYYY-MM-DD",
+        "weight_kg": "number",
+        "body_fat_pct": "number",
+        "estimation_method": "caliper | impedance | visual | dexa | hydrostatic",
+        "lean_mass_kg": "number (calculado)",
+        "wrist_cm": "number | null",
+        "neck_cm": "number | null",
+        "shoulders_cm": "number | null",
+        "chest_cm": "number | null",
+        "bicep_left_cm": "number | null",
+        "bicep_right_cm": "number | null",
+        "waist_cm": "number | null",
+        "hip_cm": "number | null",
+        "thigh_left_cm": "number | null",
+        "thigh_right_cm": "number | null",
+        "knee_cm": "number | null",
+        "calf_cm": "number | null",
+        "photo_urls": "string[]"
+      }
+    },
+    "weekly_checkin_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "user_id": "string",
+        "week_start_date": "YYYY-MM-DD",
+        "avg_habit_adherence_pct": "number",
+        "delta_weight_kg": "number | null",
+        "delta_fat_kg": "number | null",
+        "delta_lean_mass_kg": "number | null",
+        "energy_level": "1..5",
+        "hunger_level": "1..5",
+        "sleep_quality": "1..5",
+        "stress_level": "1..5",
+        "detected_outcome": "result_1 | result_2 | result_3 | result_4 | bulk_optimal | bulk_too_much_fat | bulk_stalled",
+        "recommended_action": "string"
+      }
+    },
+    "fire_test_attempt_log": {
+      "fields": {
+        "id": "string (uuid)",
+        "user_id": "string",
+        "test_id": "test_aprendiz | test_maestro | test_heroe",
+        "date": "YYYY-MM-DD",
+        "kb_weight_kg": "number",
+        "result_value": "number (reps en 5 min o 1RM/completado)",
+        "passed": "boolean",
+        "notes": "string | null"
+      }
+    }
+  }
+}

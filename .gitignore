@@ -1,0 +1,16 @@
+# Dependencias y compilaciones locales
+app/node_modules/
+app/dist/
+
+# Libros originales y volcados pesados (no subir a GitHub)
+*.pdf
+*.epub
+raw/
+bedca-database-main/
+
+# Caché de Python y archivos del sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log

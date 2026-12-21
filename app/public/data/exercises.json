@@ -1,0 +1,5016 @@
+{
+  "schema_version": "1.0",
+  "total_exercises": 114,
+  "movement_patterns": [
+    "carry",
+    "core",
+    "full_body",
+    "hinge",
+    "isolation",
+    "pull",
+    "push_horizontal",
+    "push_vertical",
+    "squat"
+  ],
+  "categories": [
+    "accesorio",
+    "aislamiento",
+    "balistico",
+    "basico",
+    "calistenia",
+    "cardio",
+    "combinacion",
+    "core",
+    "grind",
+    "malabar"
+  ],
+  "exercises": [
+    {
+      "id": "barbell_squat",
+      "name": "Sentadilla trasera con barra",
+      "aliases": [
+        "sentadilla",
+        "back squat"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "basico",
+      "movement_pattern": "squat",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "espalda_alta"
+      ],
+      "cues": [
+        "Barra sobre trapecios (nunca en el cuello), escápulas retraídas, agarre lo más cerrado posible.",
+        "Pies a la anchura de hombros o ligeramente más, puntas ~30° hacia afuera.",
+        "Iniciar movimiento llevando la cadera atrás; rodillas alineadas sobre los pies.",
+        "Peso en talones, trayectoria vertical, bajar al menos hasta paralelo (cadera bajo rodilla si hay movilidad).",
+        "Inhalar antes de bajar (maniobra Valsalva) y mantener tensión lumbar; mirada fija 2-3 m al frente."
+      ],
+      "common_mistakes": [
+        "Colapsar rodillas hacia adentro",
+        "Butt-wink / perder curva lumbar",
+        "Mirar al espejo rompiendo cuello neutral",
+        "Subir cadera más rápido que el torso"
+      ],
+      "variants": [
+        "barbell_front_squat",
+        "air_squat",
+        "kb_squat"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          75,
+          76,
+          77,
+          78
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_026.jpeg",
+        "raw/barra_libre/images/img_027.jpeg",
+        "raw/barra_libre/images/img_028.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_deadlift",
+      "name": "Peso muerto con barra",
+      "aliases": [
+        "peso muerto"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "basico",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "isquiotibiales",
+        "gluteos",
+        "erectores_espinales",
+        "dorsal",
+        "trapecio",
+        "agarre"
+      ],
+      "cues": [
+        "Barra a mitad de espinilla, pies bajo cadera a ~5 cm de la barra.",
+        "Espalda neutra/recta con curva lumbar natural, pecho alto, retracción escapular.",
+        "Barra pegada a las piernas durante todo el recorrido en línea vertical.",
+        "Primero extender rodillas elevando torso; al pasar rodillas extender cadera completamente.",
+        "Peso en talones; no tirar con los brazos, solo sujetar. Bajar de forma controlada."
+      ],
+      "common_mistakes": [
+        "Encorvar la espalda lumbar",
+        "Alejar la barra del cuerpo",
+        "Soltar el peso desde arriba",
+        "Usar calzado con suela blanda o cámara de aire"
+      ],
+      "variants": [
+        "barbell_romanian_deadlift",
+        "barbell_unilateral_deadlift",
+        "kb_deadlift"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          78,
+          79,
+          80,
+          81,
+          82
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_029.jpeg",
+        "raw/barra_libre/images/img_030.jpeg",
+        "raw/barra_libre/images/img_031.jpeg",
+        "raw/barra_libre/images/img_032.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_bench_press",
+      "name": "Press de banca",
+      "aliases": [
+        "press banca"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "banco",
+        "rack"
+      ],
+      "category": "basico",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "pectoral",
+        "deltoides_anterior",
+        "triceps"
+      ],
+      "cues": [
+        "Escápulas retraídas y abajo contra el banco; curvatura lumbar natural sin hiperarquear.",
+        "Pies firmemente apoyados en el suelo; pulgares rodeando la barra.",
+        "Agarre intermedio (55-70 cm entre índices); antebrazos verticales bajo la barra.",
+        "Ángulo de codos ~45° respecto al torso; pensar en 'partir la barra'.",
+        "Tocar ligeramente el pecho (entre mitad y base del esternón) y subir explosivo hasta bloquear codos mirando un punto fijo en el techo."
+      ],
+      "common_mistakes": [
+        "Agarre suicida sin pulgar",
+        "Abrir demasiado los codos (90°)",
+        "Media repetición sin bajar al pecho",
+        "Empujar con la cabeza o levantar los pies"
+      ],
+      "variants": [
+        "close_grip_bench_press",
+        "kb_floor_press",
+        "push_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          83,
+          84,
+          85,
+          86,
+          87,
+          88
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_034.jpeg",
+        "raw/barra_libre/images/img_035.jpeg",
+        "raw/barra_libre/images/img_036.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_overhead_press",
+      "name": "Press militar con barra",
+      "aliases": [
+        "press militar",
+        "press de hombros"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "basico",
+      "movement_pattern": "push_vertical",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "trapecio",
+        "core"
+      ],
+      "cues": [
+        "Barra en clavículas apoyada en deltoides anteriores y talón de la mano.",
+        "Codos ligeramente adelantados, antebrazos perpendiculares al suelo.",
+        "Pies a anchura de cadera; glúteos y abdomen tensos; mirada fija al frente.",
+        "Inclinar ligeramente atrás el torso (no hiperextender) para dejar pasar la barra recta cerca de la cara.",
+        "Al pasar la cabeza, meterse debajo de la barra con codos bloqueados y 'hombros activos' (encogimiento)."
+      ],
+      "common_mistakes": [
+        "Rodear la cabeza con la barra",
+        "Hiperextender la zona lumbar",
+        "Apoyar la barra en los dedos/muñecas dobladas"
+      ],
+      "variants": [
+        "barbell_push_press",
+        "barbell_javelin_press",
+        "kb_press"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          88,
+          89,
+          90
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_037.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_clean",
+      "name": "Power Clean con barra",
+      "aliases": [
+        "clean",
+        "power clean"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "basico",
+      "movement_pattern": "full_body",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "cuadriceps",
+        "trapecio",
+        "espalda",
+        "core"
+      ],
+      "cues": [
+        "Aprender de arriba abajo: posición de rack (codos altos, húmeros paralelos al suelo) -> hang/jumping position -> suelo.",
+        "Primera fase como peso muerto hasta mitad de muslo manteniendo brazos completamente rectos.",
+        "Extensión explosiva de cadera (salto) antes de encoger trapecios y tirar con brazos.",
+        "Rotar codos rápido para recibir en rack con rodillas semiflexionadas.",
+        "Descender pasando por posición de salto amortiguando con trapecios antes de bajar al suelo."
+      ],
+      "common_mistakes": [
+        "Doblar los brazos antes de extender la cadera",
+        "No activar los trapecios",
+        "Separar la barra del cuerpo",
+        "Recibir con codos bajos apuntando al suelo"
+      ],
+      "variants": [
+        "kb_clean"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_038.jpeg",
+        "raw/barra_libre/images/img_039.jpeg",
+        "raw/barra_libre/images/img_040.jpeg",
+        "raw/barra_libre/images/img_041.jpeg",
+        "raw/barra_libre/images/img_042.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_front_squat",
+      "name": "Sentadilla frontal con barra",
+      "aliases": [
+        "sentadilla frontal",
+        "front squat"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "squat",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "core",
+        "espalda_alta",
+        "gluteos"
+      ],
+      "cues": [
+        "Barra en posición de rack (sobre deltoides anteriores), codos altos y húmeros paralelos al suelo.",
+        "Si falta flexibilidad, sujetar con dedos índice y medio.",
+        "Torso lo más vertical posible; rodillas hacia afuera y adelante sobre los pies.",
+        "Bajar al menos hasta paralelo manteniendo presión intraabdominal."
+      ],
+      "common_mistakes": [
+        "Dejar caer los codos",
+        "Inclinar el torso hacia adelante",
+        "Sostener la barra con las muñecas en vez de hombros"
+      ],
+      "variants": [
+        "barbell_squat",
+        "kb_rack_squat"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          97,
+          98,
+          99
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_043.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_row",
+      "name": "Remo con barra (Pendlay)",
+      "aliases": [
+        "remo",
+        "remo con barra",
+        "row"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "dorsal",
+        "espalda_alta",
+        "romboides",
+        "biceps",
+        "core"
+      ],
+      "cues": [
+        "Barra parte y termina en el suelo en cada repetición.",
+        "Torso casi paralelo al suelo con hombros más altos que la cadera y curva lumbar protegida.",
+        "Tirar de la barra hasta tocar las costillas inferiores.",
+        "Bajar la barra al suelo, soltar aire y reiniciar sin mantenerla colgada."
+      ],
+      "common_mistakes": [
+        "Usar demasiado peso y balancear el torso",
+        "Bajar el torso para acortar el recorrido",
+        "Perder la curva lumbar"
+      ],
+      "variants": [
+        "kb_row",
+        "inverted_row"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          99,
+          100,
+          101
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_043.jpeg",
+        "raw/barra_libre/images/img_044.jpeg",
+        "raw/barra_libre/images/img_045.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_romanian_deadlift",
+      "name": "Peso muerto rumano",
+      "aliases": [
+        "peso muerto rumano",
+        "peso muerto piernas rectas"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "isquiotibiales",
+        "gluteos",
+        "erectores_espinales"
+      ],
+      "cues": [
+        "Empieza de pie (desde rack o tras peso muerto) en fase excéntrica.",
+        "Rodillas ligeramente flexionadas con ángulo fijo durante todo el movimiento.",
+        "Llevar cadera atrás deslizando la barra pegada a las piernas; activar dorsales.",
+        "Bajar hasta justo antes de perder integridad lumbar y revertir."
+      ],
+      "common_mistakes": [
+        "Adelantar las rodillas transfiriendo carga a cuádriceps",
+        "Separar la barra de las piernas",
+        "Redondear la espalda baja"
+      ],
+      "variants": [
+        "barbell_deadlift",
+        "kb_single_leg_deadlift"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          101,
+          102
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_046.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_push_press",
+      "name": "Push press con barra",
+      "aliases": [
+        "push press"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "push_vertical",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "cuadriceps",
+        "gluteos",
+        "core"
+      ],
+      "cues": [
+        "Barra apoyada en hombros/clavículas, no en manos.",
+        "Rápida flexión de cadera y rodillas (1/4 sentadilla) con torso vertical.",
+        "Extender violentamente desde los talones y completar el empuje con brazos.",
+        "Permite levantar un 20-30% más que el press militar estricto."
+      ],
+      "common_mistakes": [
+        "Inclinar torso hacia adelante en la flexión",
+        "Empujar desde puntas en vez de talones",
+        "Fuga de potencia por barra en las manos"
+      ],
+      "variants": [
+        "barbell_overhead_press",
+        "kb_push_press"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          102,
+          103
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_047.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_sit_up",
+      "name": "Sit-up con barra",
+      "aliases": [
+        "sit-up con barra"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "abdomen",
+        "flexores_cadera",
+        "hombros"
+      ],
+      "cues": [
+        "Tumbado boca arriba, piernas estiradas, barra sobre brazos extendidos como en final de press banca.",
+        "Contraer abdominales para elevar el torso hasta quedar sentado en ángulo recto con la barra sobre la cabeza."
+      ],
+      "common_mistakes": [
+        "No controlar el descenso",
+        "Usar peso excesivo sin control"
+      ],
+      "variants": [
+        "hanging_leg_raise",
+        "plank"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          104
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_048.jpeg",
+        "raw/barra_libre/images/img_049.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_roll_out",
+      "name": "Roll-out con barra",
+      "aliases": [
+        "roll-out",
+        "roll-out con barra"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "abdomen",
+        "core",
+        "dorsal",
+        "hombros"
+      ],
+      "cues": [
+        "Usar barra cargada con discos redondos (o rueda abdominal).",
+        "De rodillas, rodar la barra hacia adelante manteniendo espalda neutra y abdomen tenso, y regresar."
+      ],
+      "common_mistakes": [
+        "Arquear la zona lumbar al extenderse"
+      ],
+      "variants": [
+        "plank"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          105
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_048.jpeg",
+        "raw/barra_libre/images/img_049.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_lunge",
+      "name": "Desplante / zancada con barra",
+      "aliases": [
+        "desplantes con barra",
+        "zancada con barra"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "cues": [
+        "Barra en espalda igual que en sentadilla; pies cerca con puntas casi al frente.",
+        "Zancada controlada hasta ~90° en ambas rodillas sin golpear el suelo con la rodilla trasera.",
+        "Empujar desde el talón de la pierna adelantada para volver; torso cercano a la vertical.",
+        "Si molestan las rodillas, hacer zancada hacia atrás."
+      ],
+      "common_mistakes": [
+        "Dejar caer la rodilla trasera contra el suelo",
+        "Empujar desde la punta del pie"
+      ],
+      "variants": [
+        "kb_lunge",
+        "bodyweight_lunge"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          107,
+          108
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_050.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_javelin_press",
+      "name": "Press unilateral jabalina con barra",
+      "aliases": [
+        "press jabalina",
+        "press unilateral"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "push_vertical",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "deltoides",
+        "antebrazo",
+        "core",
+        "triceps"
+      ],
+      "cues": [
+        "Agarrar la barra por el centro con una sola mano y empujar verticalmente manteniendo el equilibrio.",
+        "Si no es posible equilibrar la barra vacía, sustituir por mancuerna o kettlebell."
+      ],
+      "common_mistakes": [
+        "Perder alineación de la muñeca o estabilidad del torso"
+      ],
+      "variants": [
+        "kb_press",
+        "barbell_overhead_press"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          108,
+          109
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_051.jpeg",
+        "raw/barra_libre/images/img_052.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_unilateral_curl",
+      "name": "Curl unilateral con barra",
+      "aliases": [
+        "curl unilateral"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "biceps",
+        "antebrazo",
+        "agarre"
+      ],
+      "cues": [
+        "Agarrar barra por el centro con una mano y realizar curl controlando el equilibrio lateral."
+      ],
+      "common_mistakes": [
+        "Usar inercia o balanceo"
+      ],
+      "variants": [
+        "barbell_bicep_curl"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          109
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_051.jpeg",
+        "raw/barra_libre/images/img_052.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_unilateral_deadlift",
+      "name": "Peso muerto unilateral con barra",
+      "aliases": [
+        "peso muerto unilateral"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "hinge",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "oblicuos",
+        "agarre",
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "cues": [
+        "Barra colocada a un lado del cuerpo; técnica idéntica al peso muerto pero agarrando con una mano.",
+        "Mantener torso sin inclinación lateral; empezar con poco peso."
+      ],
+      "common_mistakes": [
+        "Inclinar el torso hacia el lado de la barra",
+        "Encorvar la espalda"
+      ],
+      "variants": [
+        "kb_suitcase_deadlift"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          109,
+          110
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_053.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_bicep_curl",
+      "name": "Curl de bíceps con barra",
+      "aliases": [
+        "curl con barra",
+        "curl de bíceps"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "biceps",
+        "antebrazo"
+      ],
+      "cues": [
+        "Agarre supino a anchura de hombros, codos cerca del cuerpo, muñecas rectas.",
+        "Flexionar codos controladamente sin balancear la cadera; mantener leve tensión abajo sin bloquear del todo."
+      ],
+      "common_mistakes": [
+        "Balancear cadera o espalda",
+        "Usar carga excesiva en aislamiento"
+      ],
+      "variants": [
+        "barbell_reverse_curl",
+        "chin_up",
+        "kb_towel_bicep_curl"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          111,
+          112
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_054.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_reverse_curl",
+      "name": "Curl de bíceps invertido con barra",
+      "aliases": [
+        "curl invertido",
+        "curl de bíceps invertido"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "antebrazo",
+        "braquiorradial",
+        "biceps"
+      ],
+      "cues": [
+        "Agarre prono (palmas hacia abajo/ti), codos cerca del cuerpo, muñecas rectas.",
+        "Aguantar 1 segundo arriba y bajar controlado; no usar mucho peso."
+      ],
+      "common_mistakes": [
+        "Doblar las muñecas",
+        "Usar demasiado peso"
+      ],
+      "variants": [
+        "barbell_bicep_curl"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          112,
+          113
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_055.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_shrug",
+      "name": "Encogimiento de hombros con barra",
+      "aliases": [
+        "encogimientos",
+        "encogimiento con barra",
+        "shrugs"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "discos"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "trapecio",
+        "agarre"
+      ],
+      "cues": [
+        "De pie como en posición final de peso muerto, brazos rectos.",
+        "Elevar hombros directamente hacia las orejas sin rotarlos; aguantar 2 segundos arriba y bajar."
+      ],
+      "common_mistakes": [
+        "Rodar los hombros en círculos"
+      ],
+      "variants": [],
+      "source_pages": {
+        "barra_libre": [
+          113,
+          114
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_056.jpeg"
+      ]
+    },
+    {
+      "id": "barbell_calf_raise",
+      "name": "Elevación de talones con barra",
+      "aliases": [
+        "elevacion de talones",
+        "elevaciones de talón"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "gemelos",
+        "pantorrillas"
+      ],
+      "cues": [
+        "Barra en espalda como en sentadilla; apoyar parte delantera del pie sobre superficie elevada (discos).",
+        "Subir al máximo de puntillas, aguantar 2 segundos y bajar controlado sin rebotar.",
+        "Trabajar en jaula de potencia por seguridad; 10-15 repeticiones (predominio fibras lentas)."
+      ],
+      "common_mistakes": [
+        "Rebotar en la parte baja",
+        "Perder tensión del torso"
+      ],
+      "variants": [],
+      "source_pages": {
+        "barra_libre": [
+          114,
+          115
+        ]
+      },
+      "images": [
+        "raw/barra_libre/images/img_057.jpeg"
+      ]
+    },
+    {
+      "id": "kb_deadlift",
+      "name": "Deadlift básico con kettlebell",
+      "aliases": [
+        "deadlift"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "espalda_baja",
+        "core"
+      ],
+      "cues": [
+        "Pies algo más abiertos que hombros, kettlebell entre los pies.",
+        "Bisagra de cadera, pecho alto, hombros atrás (retracción escapular), cuello neutral mirando 2-3 m al frente.",
+        "Practicar a pocos centímetros de una pared para asegurar buena postura."
+      ],
+      "common_mistakes": [
+        "Encorvar la espalda",
+        "Sobreextender el cuello",
+        "Adelantar o soltar los hombros"
+      ],
+      "variants": [
+        "kb_suitcase_deadlift",
+        "kb_sumo_deadlift",
+        "barbell_deadlift"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_035.jpeg",
+        "raw/efecto_kettlebell/images/img_036.jpeg",
+        "raw/efecto_kettlebell/images/img_037.jpeg",
+        "raw/efecto_kettlebell/images/img_038.jpeg",
+        "raw/efecto_kettlebell/images/img_039.jpeg",
+        "raw/efecto_kettlebell/images/img_040.jpeg",
+        "raw/efecto_kettlebell/images/img_041.jpeg",
+        "raw/efecto_kettlebell/images/img_042.jpeg",
+        "raw/efecto_kettlebell/images/img_043.jpeg"
+      ]
+    },
+    {
+      "id": "kb_suitcase_deadlift",
+      "name": "Deadlift maleta con kettlebell",
+      "aliases": [
+        "deadlift maleta"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "hinge",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "oblicuos",
+        "core",
+        "agarre"
+      ],
+      "cues": [
+        "Levantar kettlebell por un lado del cuerpo como un maletín evitando inclinación lateral."
+      ],
+      "common_mistakes": [
+        "Dejar caer el hombro hacia el lado cargado"
+      ],
+      "variants": [
+        "kb_deadlift",
+        "barbell_unilateral_deadlift"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          62
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_044.jpeg",
+        "raw/efecto_kettlebell/images/img_045.jpeg"
+      ]
+    },
+    {
+      "id": "kb_sumo_deadlift",
+      "name": "Deadlift sumo con kettlebell",
+      "aliases": [
+        "deadlift sumo"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "aductores",
+        "gluteos",
+        "isquiotibiales",
+        "cuadriceps"
+      ],
+      "cues": [
+        "Piernas más abiertas con puntas hacia afuera; kettlebell sube verticalmente entre las piernas."
+      ],
+      "common_mistakes": [
+        "Colapsar rodillas hacia adentro"
+      ],
+      "variants": [
+        "kb_deadlift"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          63
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_046.jpeg",
+        "raw/efecto_kettlebell/images/img_047.jpeg"
+      ]
+    },
+    {
+      "id": "kb_deadlift_high_pull",
+      "name": "Deadlift high pull con kettlebell",
+      "aliases": [
+        "deadlift high pull"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "trapecio",
+        "hombros"
+      ],
+      "cues": [
+        "Extensión rápida de cadera seguida de tirón vertical hasta altura de barbilla/pecho."
+      ],
+      "common_mistakes": [
+        "Tirar antes de extender la cadera"
+      ],
+      "variants": [
+        "kb_high_pull"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          64
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_048.jpeg"
+      ]
+    },
+    {
+      "id": "kb_single_leg_deadlift",
+      "name": "Deadlift con una pierna",
+      "aliases": [
+        "deadlift con 1 pierna",
+        "deadlift 1 pierna"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "hinge",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "isquiotibiales",
+        "gluteos",
+        "core",
+        "estabilizadores_cadera"
+      ],
+      "cues": [
+        "Mantener espalda recta y cadera cuadrada mientras una pierna se extiende atrás buscando equilibrio."
+      ],
+      "common_mistakes": [
+        "Rotar la cadera abriendo la pelvis"
+      ],
+      "variants": [
+        "kb_deadlift"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          65,
+          66,
+          67
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_049.jpeg",
+        "raw/efecto_kettlebell/images/img_050.jpeg",
+        "raw/efecto_kettlebell/images/img_051.jpeg",
+        "raw/efecto_kettlebell/images/img_052.jpeg"
+      ]
+    },
+    {
+      "id": "kb_squat",
+      "name": "Squat básico con kettlebell (Goblet)",
+      "aliases": [
+        "squat",
+        "goblet squat"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "squat",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "core"
+      ],
+      "cues": [
+        "Kettlebell al pecho con ambas manos; inspirar al bajar y espirar al subir; talones pegados al suelo."
+      ],
+      "common_mistakes": [
+        "Despegar talones del suelo",
+        "Dejar caer el torso hacia adelante"
+      ],
+      "variants": [
+        "kb_rack_squat",
+        "barbell_squat"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          68,
+          69,
+          70,
+          71,
+          72
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_053.jpeg",
+        "raw/efecto_kettlebell/images/img_054.jpeg",
+        "raw/efecto_kettlebell/images/img_055.jpeg",
+        "raw/efecto_kettlebell/images/img_056.jpeg"
+      ]
+    },
+    {
+      "id": "kb_rack_squat",
+      "name": "Squat en rack",
+      "aliases": [
+        "squat en rack"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "core",
+        "hombros"
+      ],
+      "cues": [
+        "Sujetar kettlebell en posición de rack (un lado); torso vertical y abdomen tenso."
+      ],
+      "common_mistakes": [
+        "Dejar caer el codo o inclinar el torso"
+      ],
+      "variants": [
+        "kb_double_rack_squat",
+        "kb_squat"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          73,
+          74
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_057.jpeg",
+        "raw/efecto_kettlebell/images/img_058.jpeg",
+        "raw/efecto_kettlebell/images/img_059.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_rack_squat",
+      "name": "Squat en rack doble",
+      "aliases": [
+        "squat en rack doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "squat",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "core",
+        "espalda_alta"
+      ],
+      "cues": [
+        "Dos kettlebells en rack doble; escápulas retraídas y torso lo más recto posible."
+      ],
+      "common_mistakes": [
+        "Doblar el torso hacia adelante por la carga"
+      ],
+      "variants": [
+        "kb_rack_squat",
+        "barbell_front_squat"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          75,
+          76
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_060.jpeg",
+        "raw/efecto_kettlebell/images/img_061.jpeg"
+      ]
+    },
+    {
+      "id": "kb_lunge",
+      "name": "Desplante con kettlebell",
+      "aliases": [
+        "desplante",
+        "desplantes"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "cues": [
+        "Alternar agarres (lado, rack o pecho); rodilla adelantada sobre tobillo, torso erguido."
+      ],
+      "common_mistakes": [
+        "Inclinar torso excesivamente o golpear rodilla trasera"
+      ],
+      "variants": [
+        "kb_lateral_lunge",
+        "barbell_lunge"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          77,
+          78,
+          79
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_062.jpeg",
+        "raw/efecto_kettlebell/images/img_063.jpeg",
+        "raw/efecto_kettlebell/images/img_064.jpeg",
+        "raw/efecto_kettlebell/images/img_065.jpeg",
+        "raw/efecto_kettlebell/images/img_066.jpeg"
+      ]
+    },
+    {
+      "id": "kb_lateral_lunge",
+      "name": "Desplante lateral con kettlebell",
+      "aliases": [
+        "desplante lateral"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "aductores",
+        "abductores",
+        "gluteos",
+        "cuadriceps"
+      ],
+      "cues": [
+        "Paso lateral amplio manteniendo pierna contraria extendida y ambos pies apoyados."
+      ],
+      "common_mistakes": [
+        "Despegar talón del pie flexionado"
+      ],
+      "variants": [
+        "kb_lunge"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          80
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_067.jpeg"
+      ]
+    },
+    {
+      "id": "kb_pistol_squat",
+      "name": "Pistol squat",
+      "aliases": [
+        "pistol",
+        "pistol squat"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell",
+        "peso_corporal"
+      ],
+      "category": "grind",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "core",
+        "movilidad_tobillo"
+      ],
+      "cues": [
+        "Sentadilla a una pierna; usar apoyo en marco de puerta en progresión básica; añadir KB como contrapeso en avanzado."
+      ],
+      "common_mistakes": [
+        "Perder equilibrio o despegar talón"
+      ],
+      "variants": [
+        "single_leg_squat"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          81,
+          82
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_069.jpeg",
+        "raw/efecto_kettlebell/images/img_070.jpeg"
+      ]
+    },
+    {
+      "id": "kb_jump_squat",
+      "name": "Squat con salto con kettlebell",
+      "aliases": [
+        "squat con salto"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "squat",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "gemelos",
+        "potencia"
+      ],
+      "cues": [
+        "Sujetar kettlebell pegada delante del pecho o espalda (si no golpea); aterrizar suavemente flexionando rodillas."
+      ],
+      "common_mistakes": [
+        "Aterrizar con piernas rígidas",
+        "Dejar que la kettlebell golpee el cuerpo"
+      ],
+      "variants": [
+        "air_squat"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          83,
+          84
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_071.jpeg"
+      ]
+    },
+    {
+      "id": "kb_swing",
+      "name": "Swing a dos manos (hard-style)",
+      "aliases": [
+        "swing",
+        "kettlebell swing"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "espalda",
+        "hombros",
+        "agarre"
+      ],
+      "cues": [
+        "Inicio con kettlebell algo adelantada; bisagra de cadera, no sentadilla.",
+        "Pies apoyados, peso en talones, punteras <30°; brazos actúan como cuerdas.",
+        "Extensión explosiva de cadera proyecta la kettlebell hasta altura del pecho.",
+        "Inspirar al bajar y espirar fuerte en la subida; no bajar la guardia en la última repetición."
+      ],
+      "common_mistakes": [
+        "Hacer sentadilla en lugar de bisagra de cadera",
+        "Hiperextender espalda lumbar arriba",
+        "Apertura incompleta de cadera",
+        "Bajar la guardia en la última repetición"
+      ],
+      "variants": [
+        "kb_one_arm_swing",
+        "kb_power_swing",
+        "kb_double_swing",
+        "kb_american_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_072.jpeg",
+        "raw/efecto_kettlebell/images/img_073.jpeg",
+        "raw/efecto_kettlebell/images/img_074.jpeg",
+        "raw/efecto_kettlebell/images/img_075.jpeg",
+        "raw/efecto_kettlebell/images/img_076.jpeg",
+        "raw/efecto_kettlebell/images/img_077.jpeg",
+        "raw/efecto_kettlebell/images/img_078.jpeg",
+        "raw/efecto_kettlebell/images/img_079.jpeg"
+      ]
+    },
+    {
+      "id": "kb_power_swing",
+      "name": "Power swing",
+      "aliases": [
+        "power swing"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "agarre"
+      ],
+      "cues": [
+        "Igual que el swing hard-style pero frenando y devolviendo activamente la kettlebell hacia abajo con máxima tensión."
+      ],
+      "common_mistakes": [
+        "No apretar el agarre al final de la subida"
+      ],
+      "variants": [
+        "kb_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          95,
+          96,
+          97
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_081.jpeg",
+        "raw/efecto_kettlebell/images/img_082.jpeg"
+      ]
+    },
+    {
+      "id": "kb_one_arm_swing",
+      "name": "Swing a una mano",
+      "aliases": [
+        "swing una mano",
+        "swing 1 mano"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "hinge",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "oblicuos",
+        "agarre"
+      ],
+      "cues": [
+        "Evitar rotación del torso (anti-rotación); empezar siempre con el lado débil para igualar repeticiones."
+      ],
+      "common_mistakes": [
+        "Rotar excesivamente el torso",
+        "Demasiado swing descendente bajando la espalda"
+      ],
+      "variants": [
+        "kb_swing",
+        "kb_double_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          98,
+          99,
+          100,
+          101
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_084.jpeg",
+        "raw/efecto_kettlebell/images/img_085.jpeg",
+        "raw/efecto_kettlebell/images/img_086.jpeg",
+        "raw/efecto_kettlebell/images/img_087.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_swing",
+      "name": "Swing doble",
+      "aliases": [
+        "swing doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "agarre"
+      ],
+      "cues": [
+        "Dos kettlebells; base de pies más amplia para dejar paso a los antebrazos."
+      ],
+      "common_mistakes": [
+        "Perder extensión de cadera o estabilidad lumbar"
+      ],
+      "variants": [
+        "kb_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          102,
+          103
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_088.jpeg"
+      ]
+    },
+    {
+      "id": "kb_american_swing",
+      "name": "Swing americano",
+      "aliases": [
+        "swing americano"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "hombros",
+        "core"
+      ],
+      "cues": [
+        "Solo si se tiene buena movilidad torácica/hombro sin despegar lumbares; llevar KB sobre la cabeza."
+      ],
+      "common_mistakes": [
+        "No extender completamente los brazos arriba",
+        "Hiperextender lumbares por falta de movilidad de hombro"
+      ],
+      "variants": [
+        "kb_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          104,
+          105,
+          106,
+          107,
+          108
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_089.jpeg",
+        "raw/efecto_kettlebell/images/img_090.jpeg",
+        "raw/efecto_kettlebell/images/img_092.jpeg",
+        "raw/efecto_kettlebell/images/img_093.jpeg",
+        "raw/efecto_kettlebell/images/img_094.jpeg",
+        "raw/efecto_kettlebell/images/img_095.jpeg",
+        "raw/efecto_kettlebell/images/img_096.jpeg"
+      ]
+    },
+    {
+      "id": "kb_clean",
+      "name": "Clean con kettlebell",
+      "aliases": [
+        "clean"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "espalda",
+        "biceps",
+        "core",
+        "agarre"
+      ],
+      "cues": [
+        "Swing inicial pegado al cuerpo; 'domar el arco' llevando el codo pegado a las costillas.",
+        "Introducir la mano en el asa antes del impacto para aterrizar suave en posición de rack (muñeca recta)."
+      ],
+      "common_mistakes": [
+        "Separar mucho el codo del cuerpo",
+        "Dejar que la KB golpee fuerte el antebrazo",
+        "Abrir arco lateralmente"
+      ],
+      "variants": [
+        "kb_double_clean",
+        "kb_dead_clean",
+        "kb_bottom_up_clean",
+        "barbell_clean"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          109,
+          110,
+          111,
+          112,
+          113,
+          114
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_097.jpeg",
+        "raw/efecto_kettlebell/images/img_098.jpeg",
+        "raw/efecto_kettlebell/images/img_099.jpeg",
+        "raw/efecto_kettlebell/images/img_100.jpeg",
+        "raw/efecto_kettlebell/images/img_101.jpeg",
+        "raw/efecto_kettlebell/images/img_102.jpeg",
+        "raw/efecto_kettlebell/images/img_103.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_clean",
+      "name": "Clean doble",
+      "aliases": [
+        "clean doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "espalda",
+        "agarre"
+      ],
+      "cues": [
+        "Dos kettlebells simultáneas a posición de rack doble; mujeres pueden usar rack algo más abierto."
+      ],
+      "common_mistakes": [
+        "Separar codos o perder tensión abdominal"
+      ],
+      "variants": [
+        "kb_clean"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          115,
+          116
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_104.jpeg",
+        "raw/efecto_kettlebell/images/img_105.jpeg",
+        "raw/efecto_kettlebell/images/img_106.jpeg"
+      ]
+    },
+    {
+      "id": "kb_dead_clean",
+      "name": "Dead clean",
+      "aliases": [
+        "dead clean"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "potencia",
+        "core"
+      ],
+      "cues": [
+        "Parte del suelo sin balanceo previo; requiere máxima aceleración de cadera."
+      ],
+      "common_mistakes": [
+        "Tirar solo con el brazo"
+      ],
+      "variants": [
+        "kb_clean"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          117,
+          118,
+          119
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_107.jpeg",
+        "raw/efecto_kettlebell/images/img_108.jpeg",
+        "raw/efecto_kettlebell/images/img_109.jpeg",
+        "raw/efecto_kettlebell/images/img_110.jpeg"
+      ]
+    },
+    {
+      "id": "kb_alternating_clean",
+      "name": "Clean alternado",
+      "aliases": [
+        "clean alternado"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "coordinacion"
+      ],
+      "cues": [
+        "Dos kettlebells en fases contrarias: una sube a rack mientras la otra desciende."
+      ],
+      "common_mistakes": [
+        "Perder coordinación o tensión del core"
+      ],
+      "variants": [
+        "kb_double_clean"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          120
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_111.jpeg"
+      ]
+    },
+    {
+      "id": "kb_bottom_up_clean",
+      "name": "Clean bottom-up",
+      "aliases": [
+        "clean bottom up"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "agarre",
+        "antebrazo",
+        "core",
+        "hombro"
+      ],
+      "cues": [
+        "Terminar con la base de la kettlebell mirando hacia arriba; apretar agarre al máximo."
+      ],
+      "common_mistakes": [
+        "Doblar muñeca"
+      ],
+      "variants": [
+        "kb_clean",
+        "kb_bottom_up_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          121,
+          122
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_112.jpeg"
+      ]
+    },
+    {
+      "id": "kb_press",
+      "name": "Press de hombro con kettlebell",
+      "aliases": [
+        "press"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_vertical",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "core",
+        "gluteos"
+      ],
+      "cues": [
+        "Desde posición de rack, tensar glúteos y abdomen, rodillas bloqueadas.",
+        "Empujar vertical hasta bloquear codo con bíceps cerca de la oreja y muñeca alineada."
+      ],
+      "common_mistakes": [
+        "Separar demasiado el brazo de la oreja",
+        "Doblar la muñeca hacia atrás",
+        "Inclinar o arquear en exceso la espalda"
+      ],
+      "variants": [
+        "kb_double_press",
+        "kb_push_press",
+        "kb_bottom_up_press",
+        "barbell_overhead_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          123,
+          124,
+          125,
+          126,
+          127
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_114.jpeg",
+        "raw/efecto_kettlebell/images/img_115.jpeg",
+        "raw/efecto_kettlebell/images/img_116.jpeg",
+        "raw/efecto_kettlebell/images/img_117.jpeg",
+        "raw/efecto_kettlebell/images/img_118.jpeg",
+        "raw/efecto_kettlebell/images/img_119.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_press",
+      "name": "Press doble con kettlebells",
+      "aliases": [
+        "press doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_vertical",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "core"
+      ],
+      "cues": [
+        "Desde rack doble, subir ambas kettlebells a la misma velocidad."
+      ],
+      "common_mistakes": [
+        "Desincronizar lados o arquear espalda baja"
+      ],
+      "variants": [
+        "kb_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          128
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_120.jpeg"
+      ]
+    },
+    {
+      "id": "kb_alternating_press",
+      "name": "Press alternado con kettlebells",
+      "aliases": [
+        "press alternado"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_vertical",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "core",
+        "coordinacion"
+      ],
+      "cues": [
+        "Dos variantes: una sube mientras la otra espera en rack, o fases opuestas simultáneas."
+      ],
+      "common_mistakes": [
+        "Perder tensión lumbar"
+      ],
+      "variants": [
+        "kb_double_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          129
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_121.jpeg"
+      ]
+    },
+    {
+      "id": "kb_push_press",
+      "name": "Push press con kettlebell",
+      "aliases": [
+        "push press"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "push_vertical",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "cuadriceps",
+        "gluteos"
+      ],
+      "cues": [
+        "Ligera flexión y extensión explosiva de cadera/rodillas; permite 20-30% más peso que el press estricto."
+      ],
+      "common_mistakes": [
+        "No usar la cadera y hacer un press lento"
+      ],
+      "variants": [
+        "kb_press",
+        "kb_push_jerk",
+        "barbell_push_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          130,
+          131,
+          132
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_122.jpeg",
+        "raw/efecto_kettlebell/images/img_123.jpeg",
+        "raw/efecto_kettlebell/images/img_124.jpeg",
+        "raw/efecto_kettlebell/images/img_125.jpeg"
+      ]
+    },
+    {
+      "id": "kb_push_jerk",
+      "name": "Push jerk con kettlebell",
+      "aliases": [
+        "push jerk"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "push_vertical",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "deltoides",
+        "triceps",
+        "cuadriceps",
+        "gluteos",
+        "potencia"
+      ],
+      "cues": [
+        "Doble flexión de cadera: impulso inicial -> segunda flexión rápida para meterse bajo la KB bloqueada."
+      ],
+      "common_mistakes": [
+        "No bloquear el codo al recibir abajo"
+      ],
+      "variants": [
+        "kb_push_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          133,
+          134,
+          135
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_126.jpeg",
+        "raw/efecto_kettlebell/images/img_127.jpeg",
+        "raw/efecto_kettlebell/images/img_128.jpeg"
+      ]
+    },
+    {
+      "id": "kb_bottom_up_press",
+      "name": "Press bottom-up",
+      "aliases": [
+        "press bottom up"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_vertical",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "deltoides",
+        "agarre",
+        "antebrazo",
+        "manguito_rotador",
+        "core"
+      ],
+      "cues": [
+        "Empujar con la bola invertida hacia arriba; máxima tensión en agarre y estabilizadores de hombro."
+      ],
+      "common_mistakes": [
+        "Relajar el agarre"
+      ],
+      "variants": [
+        "kb_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          136
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_129.jpeg"
+      ]
+    },
+    {
+      "id": "kb_floor_press",
+      "name": "Press en el suelo con kettlebell",
+      "aliases": [
+        "press en el suelo",
+        "floor press"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_horizontal",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "pectoral",
+        "triceps",
+        "deltoides_anterior"
+      ],
+      "cues": [
+        "Coger y soltar KB rodando de costado para proteger el hombro; retracción escapular y codo cerca del cuerpo."
+      ],
+      "common_mistakes": [
+        "Forzar el hombro al coger o soltar la kettlebell"
+      ],
+      "variants": [
+        "kb_double_floor_press",
+        "barbell_bench_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          137,
+          138,
+          139
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_130.jpeg",
+        "raw/efecto_kettlebell/images/img_131.jpeg",
+        "raw/efecto_kettlebell/images/img_132.jpeg",
+        "raw/efecto_kettlebell/images/img_133.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_floor_press",
+      "name": "Press en el suelo doble",
+      "aliases": [
+        "press en el suelo doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "pectoral",
+        "triceps",
+        "deltoides_anterior"
+      ],
+      "cues": [
+        "Dos kettlebells subiendo y bajando simultáneamente hasta tocar ligeramente codos en el suelo."
+      ],
+      "common_mistakes": [
+        "Forzar hombro en la entrada/salida"
+      ],
+      "variants": [
+        "kb_floor_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          140,
+          141
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_134.jpeg",
+        "raw/efecto_kettlebell/images/img_135.jpeg"
+      ]
+    },
+    {
+      "id": "kb_high_pull",
+      "name": "High-pull con kettlebell",
+      "aliases": [
+        "high pull",
+        "high-pull"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "trapecio",
+        "deltoides",
+        "espalda"
+      ],
+      "cues": [
+        "Paso previo al snatch; trayectoria más vertical cerca del cuerpo impulsada por cadera."
+      ],
+      "common_mistakes": [
+        "Separar la KB del cuerpo"
+      ],
+      "variants": [
+        "kb_snatch"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          142,
+          143,
+          144
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_136.jpeg",
+        "raw/efecto_kettlebell/images/img_137.jpeg"
+      ]
+    },
+    {
+      "id": "kb_snatch",
+      "name": "Snatch con kettlebell",
+      "aliases": [
+        "snatch"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "hombros",
+        "trapecio",
+        "espalda",
+        "core",
+        "agarre"
+      ],
+      "cues": [
+        "Impulso vertical de cadera llevando la KB en un solo movimiento fluido hasta sobre la cabeza.",
+        "Introducir mano a través del asa antes del bloqueo para evitar golpes en el antebrazo.",
+        "Usar descenso tipo Girevoy en series largas para cuidar las manos."
+      ],
+      "common_mistakes": [
+        "Convertir la parte final en press",
+        "Golpear el antebrazo en la transición",
+        "Alejar la KB del cuerpo"
+      ],
+      "variants": [
+        "kb_high_pull",
+        "kb_double_snatch",
+        "kb_dead_snatch"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          145,
+          146,
+          147,
+          148,
+          149,
+          150
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_138.jpeg",
+        "raw/efecto_kettlebell/images/img_139.jpeg",
+        "raw/efecto_kettlebell/images/img_140.jpeg",
+        "raw/efecto_kettlebell/images/img_141.jpeg",
+        "raw/efecto_kettlebell/images/img_142.jpeg",
+        "raw/efecto_kettlebell/images/img_143.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_snatch",
+      "name": "Snatch doble",
+      "aliases": [
+        "snatch doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "full_body",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "hombros",
+        "core",
+        "espalda"
+      ],
+      "cues": [
+        "Dos kettlebells simultáneamente desde swing hasta bloqueo superior."
+      ],
+      "common_mistakes": [
+        "Falta de estabilidad lumbar o de hombro"
+      ],
+      "variants": [
+        "kb_snatch"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          151
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_144.jpeg"
+      ]
+    },
+    {
+      "id": "kb_dead_snatch",
+      "name": "Dead snatch",
+      "aliases": [
+        "dead snatch"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "balistico",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "hombros",
+        "potencia"
+      ],
+      "cues": [
+        "Desde el suelo sin swing previo hasta posición superior bloqueada en un tirón explosivo."
+      ],
+      "common_mistakes": [
+        "Hacer un press final por falta de aceleración"
+      ],
+      "variants": [
+        "kb_snatch"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          152,
+          153
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_145.jpeg",
+        "raw/efecto_kettlebell/images/img_146.jpeg"
+      ]
+    },
+    {
+      "id": "kb_row",
+      "name": "Row (remo) con kettlebell",
+      "aliases": [
+        "row",
+        "remo kb"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "dorsal",
+        "espalda_alta",
+        "biceps",
+        "core"
+      ],
+      "cues": [
+        "Torso inclinado casi paralelo, espalda neutra, tirar con codo pegado al costado retrayendo escápula."
+      ],
+      "common_mistakes": [
+        "Encorvar la espalda o rotar el torso"
+      ],
+      "variants": [
+        "kb_double_row",
+        "barbell_row"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          154,
+          155
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_147.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_row",
+      "name": "Row doble (bent-over row)",
+      "aliases": [
+        "row doble",
+        "bent over row"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "dorsal",
+        "espalda_alta",
+        "erectores_espinales",
+        "core"
+      ],
+      "cues": [
+        "Dos kettlebells; mantener hombros atrás juntando omóplatos."
+      ],
+      "common_mistakes": [
+        "Dejar caer los hombros al frente"
+      ],
+      "variants": [
+        "kb_row"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          156,
+          157
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_148.jpeg",
+        "raw/efecto_kettlebell/images/img_149.jpeg"
+      ]
+    },
+    {
+      "id": "kb_renegade_row",
+      "name": "Renegade row",
+      "aliases": [
+        "renegade row"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "core",
+        "dorsal",
+        "hombros",
+        "pectoral",
+        "estabilizadores"
+      ],
+      "cues": [
+        "Posición de plancha con pies separados; remar sin rotar la cadera. Con 1 KB, apoyar la mano libre en superficie elevada."
+      ],
+      "common_mistakes": [
+        "Rotar excesivamente la cadera",
+        "Usar KB de base inestable"
+      ],
+      "variants": [
+        "kb_renegade_row_push_up",
+        "kb_row"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          158,
+          159
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_150.jpeg",
+        "raw/efecto_kettlebell/images/img_151.jpeg"
+      ]
+    },
+    {
+      "id": "kb_half_tgu",
+      "name": "Medio levantamiento turco",
+      "aliases": [
+        "medio levantamiento turco"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "core",
+        "hombros",
+        "estabilizadores",
+        "gluteos"
+      ],
+      "cues": [
+        "Primera parte del TGU hasta apoyar mano y sentarse completamente erguido manteniendo vista en la KB."
+      ],
+      "common_mistakes": [
+        "Doblar el codo del brazo cargado",
+        "Apartar la vista de la KB"
+      ],
+      "variants": [
+        "kb_turkish_get_up"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          160,
+          161,
+          162
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_152.jpeg",
+        "raw/efecto_kettlebell/images/img_153.jpeg",
+        "raw/efecto_kettlebell/images/img_154.jpeg",
+        "raw/efecto_kettlebell/images/img_155.jpeg"
+      ]
+    },
+    {
+      "id": "kb_turkish_get_up",
+      "name": "Levantamiento turco (Turkish Get-Up)",
+      "aliases": [
+        "levantamiento turco",
+        "tgu",
+        "turkish get-up"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "core",
+        "hombros",
+        "gluteos",
+        "piernas",
+        "estabilizadores"
+      ],
+      "cues": [
+        "Secuencia lenta y controlada desde tumbado boca arriba hasta bipedestación y regreso inverso.",
+        "Muñeca recta, brazo completamente extendido durante todo el movimiento; mirar la KB.",
+        "Bajar hombro del brazo libre (empaquetado) y entrar/salir en posición fetal con ambas manos."
+      ],
+      "common_mistakes": [
+        "Doblar el brazo cargado",
+        "Levantar el hombro libre hacia la oreja",
+        "Hacerlo demasiado rápido"
+      ],
+      "variants": [
+        "kb_half_tgu"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          163,
+          164,
+          165,
+          166,
+          167
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_156.jpeg",
+        "raw/efecto_kettlebell/images/img_157.jpeg",
+        "raw/efecto_kettlebell/images/img_158.jpeg",
+        "raw/efecto_kettlebell/images/img_159.jpeg",
+        "raw/efecto_kettlebell/images/img_160.jpeg",
+        "raw/efecto_kettlebell/images/img_154.jpeg",
+        "raw/efecto_kettlebell/images/img_161.jpeg",
+        "raw/efecto_kettlebell/images/img_162.jpeg"
+      ]
+    },
+    {
+      "id": "kb_low_windmill",
+      "name": "Windmill bajo",
+      "aliases": [
+        "windmill bajo"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "core",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "oblicuos",
+        "isquiotibiales",
+        "core",
+        "movilidad_cadera"
+      ],
+      "cues": [
+        "Pies rotados ~45° hacia afuera del lado cargado; desplazar cadera lateralmente manteniendo espalda recta."
+      ],
+      "common_mistakes": [
+        "Flexionar lateralmente la columna en vez de bisagra de cadera"
+      ],
+      "variants": [
+        "kb_high_windmill",
+        "kb_double_windmill"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          168,
+          169
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_163.jpeg",
+        "raw/efecto_kettlebell/images/img_164.jpeg"
+      ]
+    },
+    {
+      "id": "kb_high_windmill",
+      "name": "Windmill alto (molino de viento)",
+      "aliases": [
+        "windmill",
+        "windmill alto",
+        "molino de viento"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "core",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "oblicuos",
+        "hombros",
+        "core",
+        "isquiotibiales",
+        "movilidad_cadera"
+      ],
+      "cues": [
+        "KB arriba bloqueada, mirar la KB; desplazar cadera hacia el lado cargado tocando el suelo con mano libre."
+      ],
+      "common_mistakes": [
+        "Perder bloqueo del brazo superior",
+        "Apartar la mirada de la KB"
+      ],
+      "variants": [
+        "kb_low_windmill",
+        "kb_double_windmill"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          170,
+          171
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_165.jpeg"
+      ]
+    },
+    {
+      "id": "kb_double_windmill",
+      "name": "Windmill doble",
+      "aliases": [
+        "windmill doble"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "core",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "oblicuos",
+        "hombros",
+        "core",
+        "isquiotibiales"
+      ],
+      "cues": [
+        "Combina windmill bajo y alto simultáneamente con una KB en cada mano."
+      ],
+      "common_mistakes": [
+        "Doblar el codo superior"
+      ],
+      "variants": [
+        "kb_high_windmill"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          172
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_166.jpeg"
+      ]
+    },
+    {
+      "id": "kb_russian_twist",
+      "name": "Russian twist con kettlebell",
+      "aliases": [
+        "russian twist",
+        "giro ruso"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "oblicuos",
+        "abdomen",
+        "core"
+      ],
+      "cues": [
+        "Rotación en región torácica limitando movimiento lumbar; pies elevados en versión difícil."
+      ],
+      "common_mistakes": [
+        "Girar solo brazos sin rotar torso"
+      ],
+      "variants": [],
+      "source_pages": {
+        "efecto_kettlebell": [
+          174
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_167.jpeg"
+      ]
+    },
+    {
+      "id": "kb_around_the_world",
+      "name": "Around the world",
+      "aliases": [
+        "around the world",
+        "alrededor del mundo"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "core",
+        "hombros",
+        "agarre",
+        "coordinacion"
+      ],
+      "cues": [
+        "Pasar la KB alrededor de la cintura cambiando de mano delante y detrás; mismo número de giros en ambos sentidos."
+      ],
+      "common_mistakes": [
+        "Balancear excesivamente la cadera"
+      ],
+      "variants": [
+        "kb_atw_figure_eight"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          175,
+          176
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_168.jpeg"
+      ]
+    },
+    {
+      "id": "kb_figure_eight",
+      "name": "El Ocho",
+      "aliases": [
+        "el ocho",
+        "ocho"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "core",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "piernas",
+        "core",
+        "agarre",
+        "coordinacion"
+      ],
+      "cues": [
+        "Pasar la KB dibujando un ocho entre las piernas en posición de media sentadilla."
+      ],
+      "common_mistakes": [
+        "Encorvar la espalda"
+      ],
+      "variants": [
+        "kb_atw_figure_eight"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          177
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_169.jpeg"
+      ]
+    },
+    {
+      "id": "kb_halo",
+      "name": "Halo con kettlebell",
+      "aliases": [
+        "halo"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "hombros",
+        "movilidad_toracica",
+        "core"
+      ],
+      "cues": [
+        "Usar KB ligera; rodear la cabeza pegando la KB con glúteos y abdomen tensos; ambos sentidos."
+      ],
+      "common_mistakes": [
+        "Arquear la espalda baja al pasar por detrás"
+      ],
+      "variants": [],
+      "source_pages": {
+        "efecto_kettlebell": [
+          178,
+          179
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_170.jpeg",
+        "raw/efecto_kettlebell/images/img_171.jpeg"
+      ]
+    },
+    {
+      "id": "kb_farmers_walk",
+      "name": "Paseo del granjero",
+      "aliases": [
+        "paseo del granjero",
+        "farmers walk"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "carry",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "agarre",
+        "trapecio",
+        "core",
+        "hombros"
+      ],
+      "cues": [
+        "Caminar erguido con hombros atrás y abajo sujetando cargas pesadas."
+      ],
+      "common_mistakes": [
+        "Encorvar hombros o inclinar torso"
+      ],
+      "variants": [],
+      "source_pages": {
+        "efecto_kettlebell": [
+          180
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_172.jpeg"
+      ]
+    },
+    {
+      "id": "kb_bottom_up_push_up",
+      "name": "Flexión bottom-up sobre kettlebells",
+      "aliases": [
+        "flexion bottom-up",
+        "flexiones bottom up"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "grind",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "pectoral",
+        "triceps",
+        "hombros",
+        "core",
+        "agarre"
+      ],
+      "cues": [
+        "Solo si las KB tienen base ancha y estable; si no, apoyar manos sobre el cuerpo tumbado de lado o usar rodillas."
+      ],
+      "common_mistakes": [
+        "Usar KB inestables que puedan girar y lesionar la muñeca"
+      ],
+      "variants": [
+        "push_up"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          181,
+          182
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_173.jpeg",
+        "raw/efecto_kettlebell/images/img_174.jpeg"
+      ]
+    },
+    {
+      "id": "kb_squat_press",
+      "name": "Squat & Press",
+      "aliases": [
+        "squat&press"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "deltoides",
+        "triceps",
+        "core"
+      ],
+      "cues": [
+        "Secuencia con pequeña pausa entre sentadilla y press (a diferencia del thruster que es fluido)."
+      ],
+      "common_mistakes": [
+        "Perder tensión lumbar al hacer press"
+      ],
+      "variants": [
+        "kb_thruster"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          184
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_175.jpeg",
+        "raw/efecto_kettlebell/images/img_176.jpeg"
+      ]
+    },
+    {
+      "id": "kb_thruster",
+      "name": "Thruster con kettlebell",
+      "aliases": [
+        "thruster",
+        "thrusters"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "deltoides",
+        "triceps",
+        "core"
+      ],
+      "cues": [
+        "Fusión continua y explosiva de squat en rack y push press aprovechando el impulso de la subida."
+      ],
+      "common_mistakes": [
+        "Detenerse arriba de la sentadilla perdiendo inercia"
+      ],
+      "variants": [
+        "kb_squat_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          185,
+          186
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_177.jpeg",
+        "raw/efecto_kettlebell/images/img_178.jpeg"
+      ]
+    },
+    {
+      "id": "kb_clean_press",
+      "name": "Clean & Press con kettlebell",
+      "aliases": [
+        "clean&press",
+        "clean & press"
+      ],
+      "sources": [
+        "efecto_kettlebell",
+        "barra_libre"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "espalda",
+        "deltoides",
+        "triceps",
+        "core"
+      ],
+      "cues": [
+        "Secuenciar un clean limpio a rack seguido de un press estricto."
+      ],
+      "common_mistakes": [
+        "Usar el impulso de las piernas cuando toca press estricto"
+      ],
+      "variants": [
+        "kb_clean_push_press",
+        "kb_clean_press_squat"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          187,
+          188
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_179.jpeg",
+        "raw/efecto_kettlebell/images/img_180.jpeg"
+      ]
+    },
+    {
+      "id": "kb_clean_push_press",
+      "name": "Clean & Push Press",
+      "aliases": [
+        "clean&push press"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "espalda",
+        "deltoides",
+        "triceps",
+        "cuadriceps"
+      ],
+      "cues": [
+        "Combinación balística de clean seguida de push press con impulso de cadera."
+      ],
+      "common_mistakes": [
+        "Separar el codo en el clean o inclinar torso en push press"
+      ],
+      "variants": [
+        "kb_clean_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          188
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_179.jpeg",
+        "raw/efecto_kettlebell/images/img_180.jpeg"
+      ]
+    },
+    {
+      "id": "kb_clean_press_squat",
+      "name": "Clean & Press & Squat",
+      "aliases": [
+        "clean&press&squat"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuerpo_completo"
+      ],
+      "cues": [
+        "Secuencia de clean + squat (o press) + press/squat según la variante de la sesión (ver Semana 10 escalera)."
+      ],
+      "common_mistakes": [
+        "Perder postura de rack"
+      ],
+      "variants": [
+        "kb_clean_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          189
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_181.jpeg",
+        "raw/efecto_kettlebell/images/img_182.jpeg"
+      ]
+    },
+    {
+      "id": "kb_burpee_clean_press",
+      "name": "Burpee & Clean & Press",
+      "aliases": [
+        "burpee&clean&press",
+        "burpees&clean&press"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuerpo_completo",
+        "cardio"
+      ],
+      "cues": [
+        "Burpee completo seguido de clean y press por cada lado; asegurar colocación de pies al saltar hacia adelante."
+      ],
+      "common_mistakes": [
+        "Salir descolocado al iniciar el clean tras el burpee"
+      ],
+      "variants": [
+        "burpee",
+        "kb_clean_press"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          190,
+          191,
+          192
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_183.jpeg",
+        "raw/efecto_kettlebell/images/img_184.jpeg",
+        "raw/efecto_kettlebell/images/img_185.jpeg",
+        "raw/efecto_kettlebell/images/img_186.jpeg",
+        "raw/efecto_kettlebell/images/img_187.jpeg",
+        "raw/efecto_kettlebell/images/img_188.jpeg",
+        "raw/efecto_kettlebell/images/img_189.jpeg"
+      ]
+    },
+    {
+      "id": "kb_lunge_figure_eight",
+      "name": "Desplante en ocho",
+      "aliases": [
+        "desplante en ocho"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "core",
+        "coordinacion"
+      ],
+      "cues": [
+        "Combinar desplante estático o caminando pasando la KB por debajo de la pierna adelantada."
+      ],
+      "common_mistakes": [
+        "Encorvar la espalda al pasar la KB"
+      ],
+      "variants": [
+        "kb_lunge",
+        "kb_figure_eight"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          193,
+          194,
+          195
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_190.jpeg",
+        "raw/efecto_kettlebell/images/img_191.jpeg",
+        "raw/efecto_kettlebell/images/img_192.jpeg"
+      ]
+    },
+    {
+      "id": "kb_atw_figure_eight",
+      "name": "Around the world & Ocho",
+      "aliases": [
+        "around the world & ocho",
+        "aroundthe world&ocho"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "core",
+        "piernas",
+        "hombros",
+        "coordinacion"
+      ],
+      "cues": [
+        "Alternar giros alrededor del cuerpo y pases en ocho entre piernas."
+      ],
+      "common_mistakes": [
+        "Perder control lumbar"
+      ],
+      "variants": [
+        "kb_around_the_world",
+        "kb_figure_eight"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          196,
+          197
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_193.jpeg",
+        "raw/efecto_kettlebell/images/img_194.jpeg",
+        "raw/efecto_kettlebell/images/img_195.jpeg"
+      ]
+    },
+    {
+      "id": "kb_renegade_row_push_up",
+      "name": "Renegade row con flexión",
+      "aliases": [
+        "renegade row con flexión"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "combinacion",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "core",
+        "pectoral",
+        "dorsal",
+        "triceps",
+        "hombros"
+      ],
+      "cues": [
+        "Realizar una flexión profunda entre cada repetición de renegade row."
+      ],
+      "common_mistakes": [
+        "Rotar la cadera durante el remo o hundir lumbares"
+      ],
+      "variants": [
+        "kb_renegade_row"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          198
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_196.jpeg",
+        "raw/efecto_kettlebell/images/img_197.jpeg",
+        "raw/efecto_kettlebell/images/img_198.jpeg"
+      ]
+    },
+    {
+      "id": "kb_release_swing",
+      "name": "Swing con liberación",
+      "aliases": [
+        "swing con liberación"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "coordinacion",
+        "agarre"
+      ],
+      "cues": [
+        "Soltar momentáneamente la KB arriba del swing para validar propulsión de cadera y volver a agarrarla."
+      ],
+      "common_mistakes": [
+        "Practicar sobre superficies frágiles o con gente cerca"
+      ],
+      "variants": [
+        "kb_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          252
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_210.jpeg"
+      ]
+    },
+    {
+      "id": "kb_hand_switch_swing",
+      "name": "Swing con cambio de mano",
+      "aliases": [
+        "swing con cambio de mano"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "hinge",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "coordinacion",
+        "agarre"
+      ],
+      "cues": [
+        "Swing a una mano soltando arriba y atrapando con la mano contraria."
+      ],
+      "common_mistakes": [
+        "Cambiar demasiado pronto en la bajada"
+      ],
+      "variants": [
+        "kb_one_arm_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          253
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_211.jpeg"
+      ]
+    },
+    {
+      "id": "kb_two_hand_catch_swing",
+      "name": "Swing con parada a dos manos",
+      "aliases": [
+        "swing con parada a dos manos"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "agarre",
+        "core"
+      ],
+      "cues": [
+        "Atrapar la bola con ambas manos al soltar en el punto alto del swing."
+      ],
+      "common_mistakes": [
+        "No controlar la inercia antes del descenso"
+      ],
+      "variants": [
+        "kb_release_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          254
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_212.jpeg",
+        "raw/efecto_kettlebell/images/img_213.jpeg"
+      ]
+    },
+    {
+      "id": "kb_wall_ball",
+      "name": "Wall ball con kettlebell",
+      "aliases": [
+        "wall ball"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "full_body",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "hombros",
+        "potencia"
+      ],
+      "cues": [
+        "Lanzar ligeramente hacia adelante (nunca vertical sobre la cabeza) y amortiguar al atrapar."
+      ],
+      "common_mistakes": [
+        "Lanzar directamente vertical sobre la cabeza"
+      ],
+      "variants": [],
+      "source_pages": {
+        "efecto_kettlebell": [
+          255,
+          256
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_214.jpeg",
+        "raw/efecto_kettlebell/images/img_215.jpeg",
+        "raw/efecto_kettlebell/images/img_216.jpeg"
+      ]
+    },
+    {
+      "id": "kb_hot_potato",
+      "name": "Patata caliente",
+      "aliases": [
+        "patata caliente"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "core",
+        "brazos",
+        "agarre",
+        "coordinacion"
+      ],
+      "cues": [
+        "Lanzar KB de lado a lado con antebrazos verticales y máxima concentración."
+      ],
+      "common_mistakes": [
+        "Perder la concentración"
+      ],
+      "variants": [],
+      "source_pages": {
+        "efecto_kettlebell": [
+          257,
+          258
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_217.jpeg"
+      ]
+    },
+    {
+      "id": "kb_release_clean",
+      "name": "Clean con liberación",
+      "aliases": [
+        "clean con liberación"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "pull",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "core",
+        "agarre",
+        "coordinacion"
+      ],
+      "cues": [
+        "Soltar la KB al final del clean y recoger con mano abierta a altura de hombro."
+      ],
+      "common_mistakes": [
+        "Tirar lejos del cuerpo"
+      ],
+      "variants": [
+        "kb_clean"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          259,
+          260
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_218.jpeg",
+        "raw/efecto_kettlebell/images/img_219.jpeg"
+      ]
+    },
+    {
+      "id": "kb_swing_flip",
+      "name": "Swing flip (giro 360°)",
+      "aliases": [
+        "swing flip"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "hinge",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "antebrazo",
+        "coordinacion",
+        "agarre"
+      ],
+      "cues": [
+        "Golpe de muñeca en el ápice del swing para girar la KB 360° en el aire antes de atrapar."
+      ],
+      "common_mistakes": [
+        "Realizar sin haber dominado el swing con liberación"
+      ],
+      "variants": [
+        "kb_release_swing"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          261,
+          262
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_220.jpeg",
+        "raw/efecto_kettlebell/images/img_221.jpeg"
+      ]
+    },
+    {
+      "id": "kb_release_snatch",
+      "name": "Snatch con liberación",
+      "aliases": [
+        "snatch con liberación"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "category": "malabar",
+      "movement_pattern": "full_body",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "gluteos",
+        "hombros",
+        "coordinacion",
+        "agarre"
+      ],
+      "cues": [
+        "Recoger la KB por encima de la cabeza con la palma tras soltar al final del snatch."
+      ],
+      "common_mistakes": [
+        "No amortiguar ni reorientar el asa en la bajada"
+      ],
+      "variants": [
+        "kb_snatch"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          263,
+          264
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_222.jpeg",
+        "raw/efecto_kettlebell/images/img_223.jpeg",
+        "raw/efecto_kettlebell/images/img_224.jpeg",
+        "raw/efecto_kettlebell/images/img_225.jpeg"
+      ]
+    },
+    {
+      "id": "kb_towel_bicep_curl",
+      "name": "Curl de bíceps con kettlebell y toalla",
+      "aliases": [
+        "curl de bíceps kb"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell",
+        "toalla"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "biceps",
+        "agarre"
+      ],
+      "cues": [
+        "Pasar una toalla por el asa de la KB para trabajar bíceps y agarre."
+      ],
+      "common_mistakes": [
+        "Balancear el torso"
+      ],
+      "variants": [
+        "barbell_bicep_curl"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          273
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_237.jpeg",
+        "raw/efecto_kettlebell/images/img_238.jpeg"
+      ]
+    },
+    {
+      "id": "kb_towel_tricep_extension",
+      "name": "Extensión de tríceps con kettlebell y toalla",
+      "aliases": [
+        "extensión de tríceps kb"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "kettlebell",
+        "toalla"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "cues": [
+        "Sujetar toalla pasada por el asa tras la cabeza y extender codos de forma controlada."
+      ],
+      "common_mistakes": [
+        "Abrir excesivamente los codos"
+      ],
+      "variants": [
+        "dumbbell_overhead_tricep_ext"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          273
+        ]
+      },
+      "images": [
+        "raw/efecto_kettlebell/images/img_237.jpeg",
+        "raw/efecto_kettlebell/images/img_238.jpeg"
+      ]
+    },
+    {
+      "id": "pull_up",
+      "name": "Dominadas agarre prono (pull-ups)",
+      "aliases": [
+        "dominada",
+        "dominadas",
+        "pull-ups"
+      ],
+      "sources": [
+        "barra_libre",
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "barra_dominadas"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "dorsal",
+        "espalda_alta",
+        "biceps",
+        "core"
+      ],
+      "cues": [
+        "Agarre prono (palmas al frente), brazos estirados abajo, sin kipping; barbilla supera la barra."
+      ],
+      "common_mistakes": [
+        "Usar impulso de piernas (kipping)",
+        "No bajar hasta extensión completa"
+      ],
+      "variants": [
+        "chin_up",
+        "towel_pull_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106
+        ],
+        "efecto_kettlebell": [
+          278
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "chin_up",
+      "name": "Dominadas agarre supino (chin-ups)",
+      "aliases": [
+        "chin-ups",
+        "dominada supina"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra_dominadas"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "dorsal",
+        "biceps",
+        "espalda_alta"
+      ],
+      "cues": [
+        "Agarre supino (palmas hacia ti); añadir lastre si superas 10-12 repeticiones."
+      ],
+      "common_mistakes": [
+        "No completar rango de movimiento"
+      ],
+      "variants": [
+        "pull_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106,
+          111
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "inverted_row",
+      "name": "Dominada horizontal / remo invertido",
+      "aliases": [
+        "remo invertido",
+        "dominada horizontal"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "rack"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "espalda_alta",
+        "dorsal",
+        "biceps",
+        "core"
+      ],
+      "cues": [
+        "Barra en rack a nivel de cadera; tirar del pecho hacia la barra manteniendo cuerpo alineado."
+      ],
+      "common_mistakes": [
+        "Dejar caer la cadera"
+      ],
+      "variants": [
+        "barbell_row"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          244
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "dip",
+      "name": "Fondos en paralelas (dips)",
+      "aliases": [
+        "fondos",
+        "fondos en paralelas",
+        "dips"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "paralelas"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "triceps",
+        "pectoral",
+        "deltoides_anterior"
+      ],
+      "cues": [
+        "Tronco recto enfatiza tríceps; inclinado al frente enfatiza pectoral. Añadir lastre si superas 10-12 reps."
+      ],
+      "common_mistakes": [
+        "Bajar demasiado rápido sin control de hombro"
+      ],
+      "variants": [
+        "push_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106,
+          239
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "push_up",
+      "name": "Flexiones (lagartijas)",
+      "aliases": [
+        "flexiones",
+        "lagartijas",
+        "flexión"
+      ],
+      "sources": [
+        "barra_libre",
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "pectoral",
+        "triceps",
+        "deltoides_anterior",
+        "core"
+      ],
+      "cues": [
+        "Cuerpo alineado como plancha, pecho cerca del suelo, codos a ~45°."
+      ],
+      "common_mistakes": [
+        "Hundir la cadera",
+        "Abrir codos a 90°"
+      ],
+      "variants": [
+        "clap_push_up",
+        "kb_bottom_up_push_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "clap_push_up",
+      "name": "Flexiones con palmada",
+      "aliases": [
+        "flexiones con palmada",
+        "flexión con palmada"
+      ],
+      "sources": [
+        "barra_libre",
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "pectoral",
+        "triceps",
+        "potencia",
+        "core"
+      ],
+      "cues": [
+        "Empuje explosivo despegando manos para dar palmada; en básico usar rodillas o pared."
+      ],
+      "common_mistakes": [
+        "Aterrizar con brazos bloqueados o cadera caída"
+      ],
+      "variants": [
+        "push_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          216,
+          217
+        ],
+        "efecto_kettlebell": [
+          229,
+          230
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "burpee",
+      "name": "Burpees",
+      "aliases": [
+        "burpee",
+        "burpees"
+      ],
+      "sources": [
+        "barra_libre",
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "cardio",
+      "movement_pattern": "full_body",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "cuerpo_completo",
+        "cardio"
+      ],
+      "cues": [
+        "Agacharse, salto atrás a plancha, flexión, recoger pies y salto vertical explosivo."
+      ],
+      "common_mistakes": [
+        "Perder tensión lumbar en la plancha"
+      ],
+      "variants": [
+        "kb_burpee_clean_press"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106,
+          200
+        ],
+        "efecto_kettlebell": [
+          236,
+          239
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "plank",
+      "name": "Plancha abdominal",
+      "aliases": [
+        "plancha",
+        "plancha abdominal"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "abdomen",
+        "core",
+        "gluteos"
+      ],
+      "cues": [
+        "Cuerpo recto de cabeza a talones, abdomen y glúteos contraídos."
+      ],
+      "common_mistakes": [
+        "Arquear zona lumbar o elevar glúteos"
+      ],
+      "variants": [
+        "side_plank"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106,
+          195
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "side_plank",
+      "name": "Plancha lateral",
+      "aliases": [
+        "plancha lateral"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "oblicuos",
+        "core",
+        "estabilizadores_cadera"
+      ],
+      "cues": [
+        "Alinear cuerpo de costado apoyado en antebrazo; mantener cadera elevada por ambos lados."
+      ],
+      "common_mistakes": [
+        "Dejar caer la cadera hacia el suelo"
+      ],
+      "variants": [
+        "plank"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          196
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "hanging_leg_raise",
+      "name": "Elevaciones de piernas (colgado / hasta barra)",
+      "aliases": [
+        "elevaciones de piernas",
+        "levantamiento de piernas",
+        "levantamientos de piernas"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra_dominadas"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "abdomen",
+        "flexores_cadera",
+        "agarre"
+      ],
+      "cues": [
+        "Colgado de barra, elevar piernas rectas hacia el frente/barra sin balancearse."
+      ],
+      "common_mistakes": [
+        "Usar impulso de balanceo"
+      ],
+      "variants": [
+        "knees_to_chest"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          106,
+          216,
+          228
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "knees_to_chest",
+      "name": "Rodillas al pecho (colgado)",
+      "aliases": [
+        "rodillas a pecho"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra_dominadas"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "abdomen",
+        "flexores_cadera",
+        "agarre"
+      ],
+      "cues": [
+        "Colgado de la barra, llevar rodillas hacia el pecho controlando el descenso."
+      ],
+      "common_mistakes": [
+        "Balancear el cuerpo"
+      ],
+      "variants": [
+        "hanging_leg_raise"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          219
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "mountain_climber",
+      "name": "Escaladores",
+      "aliases": [
+        "escaladores"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "cardio",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "core",
+        "flexores_cadera",
+        "cardio",
+        "hombros"
+      ],
+      "cues": [
+        "Posición de plancha alta alternando rodillas al pecho rápidamente."
+      ],
+      "common_mistakes": [
+        "Elevar demasiado la cadera"
+      ],
+      "variants": [],
+      "source_pages": {
+        "barra_libre": [
+          200
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "jump_rope",
+      "name": "Saltos de cuerda",
+      "aliases": [
+        "salto de cuerda",
+        "saltos de cuerda",
+        "comba"
+      ],
+      "sources": [
+        "barra_libre",
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "cuerda"
+      ],
+      "category": "cardio",
+      "movement_pattern": "full_body",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "gemelos",
+        "cardio",
+        "coordinacion"
+      ],
+      "cues": [
+        "Alternativa sin cuerda: elevaciones de rodilla o correr en el sitio."
+      ],
+      "common_mistakes": [
+        "Saltar demasiado alto"
+      ],
+      "variants": [],
+      "source_pages": {
+        "barra_libre": [
+          200
+        ],
+        "efecto_kettlebell": [
+          207
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "air_squat",
+      "name": "Sentadilla sin peso",
+      "aliases": [
+        "sentadilla sin peso",
+        "squat sin peso"
+      ],
+      "sources": [
+        "barra_libre",
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "squat",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos"
+      ],
+      "cues": [
+        "Pies a anchura de hombros, peso en talones, bajar al menos hasta paralelo."
+      ],
+      "common_mistakes": [
+        "Despegar talones o colapsar rodillas"
+      ],
+      "variants": [
+        "barbell_squat",
+        "kb_squat"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          200
+        ],
+        "efecto_kettlebell": [
+          207
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "bodyweight_lunge",
+      "name": "Desplante / zancada sin peso",
+      "aliases": [
+        "zancadas",
+        "desplantes sin peso"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "isquiotibiales"
+      ],
+      "cues": [
+        "Zancadas alternas manteniendo torso erguido."
+      ],
+      "common_mistakes": [
+        "Adelantar rodilla con talón despegado"
+      ],
+      "variants": [
+        "kb_lunge",
+        "barbell_lunge"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          218,
+          227
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "jump_lunge",
+      "name": "Desplante con salto",
+      "aliases": [
+        "desplante con salto"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "balistico",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "gemelos",
+        "potencia"
+      ],
+      "cues": [
+        "Alternar pierna adelantada con salto explosivo; aterrizar suave."
+      ],
+      "common_mistakes": [
+        "Golpear la rodilla trasera contra el suelo"
+      ],
+      "variants": [
+        "bodyweight_lunge"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          229
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "crunches",
+      "name": "Abdominales (en circuito HIIT)",
+      "aliases": [
+        "abdominales"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "abdomen"
+      ],
+      "cues": [
+        "Repeticiones controladas sin tirar del cuello."
+      ],
+      "common_mistakes": [
+        "Tirar de las cervicales con las manos"
+      ],
+      "variants": [
+        "plank"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          218
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "single_leg_squat",
+      "name": "Sentadilla a una pierna (sin peso)",
+      "aliases": [
+        "sentadilla a una pierna"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "squat",
+      "unilateral": true,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "cuadriceps",
+        "gluteos",
+        "equilibrio",
+        "core"
+      ],
+      "cues": [
+        "Progresión sin peso de pistol squat; usar apoyo si es necesario."
+      ],
+      "common_mistakes": [
+        "Colapsar rodilla hacia adentro"
+      ],
+      "variants": [
+        "kb_pistol_squat"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          216
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "hip_raise",
+      "name": "Levantamiento de cadera (puente glúteo)",
+      "aliases": [
+        "levantamientos de cadera"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "core",
+      "movement_pattern": "hinge",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "cues": [
+        "Ejercicio de activación en calentamiento: extender cadera contrayendo glúteos."
+      ],
+      "common_mistakes": [
+        "Hiperextender lumbares"
+      ],
+      "variants": [],
+      "source_pages": {
+        "efecto_kettlebell": [
+          207
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "light_cardio",
+      "name": "Cardio ligero (zona aeróbica ~60% FCM)",
+      "aliases": [
+        "cardio ligero"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "peso_corporal",
+        "bici_estatica",
+        "cuerda"
+      ],
+      "category": "cardio",
+      "movement_pattern": "full_body",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "cardio"
+      ],
+      "cues": [
+        "Correr suave, saltar cuerda o bici estática al 60% de la frecuencia cardíaca máxima."
+      ],
+      "common_mistakes": [
+        "Convertir el cardio ligero en esfuerzo máximo"
+      ],
+      "variants": [],
+      "source_pages": {
+        "barra_libre": [
+          211,
+          227,
+          243
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "dumbbell_overhead_tricep_ext",
+      "name": "Extensión de tríceps sobre cabeza con mancuerna",
+      "aliases": [
+        "extensiones con mancuerna"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "mancuerna"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "cues": [
+        "Sugerido para retraso en brazos (Fase IV), 8-12 reps."
+      ],
+      "common_mistakes": [
+        "Abrir codos en exceso"
+      ],
+      "variants": [
+        "barbell_skull_crusher"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          239
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "barbell_skull_crusher",
+      "name": "Extensión de tríceps tumbado con barra",
+      "aliases": [
+        "extensiones con barra tumbado"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "banco"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "cues": [
+        "Sugerido para retraso en brazos (Fase IV), 8-12 reps."
+      ],
+      "common_mistakes": [
+        "Usar peso excesivo dañando codos"
+      ],
+      "variants": [
+        "dumbbell_overhead_tricep_ext"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          239
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "close_grip_bench_press",
+      "name": "Press de banca agarre estrecho",
+      "aliases": [
+        "press banca agarre estrecho"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra",
+        "banco",
+        "rack"
+      ],
+      "category": "accesorio",
+      "movement_pattern": "push_horizontal",
+      "unilateral": false,
+      "difficulty": "intermedio",
+      "primary_muscles": [
+        "triceps",
+        "pectoral"
+      ],
+      "cues": [
+        "Agarre algo más estrecho que anchura de hombros; sugerido para brazos (Fase IV)."
+      ],
+      "common_mistakes": [
+        "Abrir demasiado los codos"
+      ],
+      "variants": [
+        "barbell_bench_press"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          239
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "towel_pull_up",
+      "name": "Dominadas con toalla",
+      "aliases": [
+        "dominadas con toalla"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "barra_dominadas",
+        "toalla"
+      ],
+      "category": "calistenia",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "avanzado",
+      "primary_muscles": [
+        "agarre",
+        "antebrazo",
+        "dorsal",
+        "biceps"
+      ],
+      "cues": [
+        "Colgar una toalla sobre la barra; sugerido para antebrazo (Fase IV)."
+      ],
+      "common_mistakes": [
+        "Usar impulso excesivo"
+      ],
+      "variants": [
+        "pull_up"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          240
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "dumbbell_fly",
+      "name": "Aperturas (flyes) con mancuernas",
+      "aliases": [
+        "flyes"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "mancuernas",
+        "banco"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "pectoral"
+      ],
+      "cues": [
+        "Sugerido para retraso en pecho (Fase IV), 8-12 reps."
+      ],
+      "common_mistakes": [
+        "Bajar en exceso forzando hombros"
+      ],
+      "variants": [
+        "barbell_bench_press"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          240
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "name": "Elevaciones laterales con mancuernas",
+      "aliases": [
+        "elevaciones laterales"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "mancuernas"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "isolation",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "deltoides_medio"
+      ],
+      "cues": [
+        "Sugerido para retraso en hombros (Fase IV), 8-12 reps."
+      ],
+      "common_mistakes": [
+        "Usar inercia o encoger trapecios"
+      ],
+      "variants": [
+        "face_pull"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          240
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "face_pull",
+      "name": "Face-pull con polea o banda elástica",
+      "aliases": [
+        "face-pull"
+      ],
+      "sources": [
+        "barra_libre"
+      ],
+      "equipment": [
+        "polea",
+        "banda_elastica"
+      ],
+      "category": "aislamiento",
+      "movement_pattern": "pull",
+      "unilateral": false,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "deltoides_posterior",
+        "espalda_alta",
+        "manguito_rotador"
+      ],
+      "cues": [
+        "Sugerido para retraso en hombros (Fase IV), 8-12 reps."
+      ],
+      "common_mistakes": [
+        "Tirar con lumbares"
+      ],
+      "variants": [
+        "dumbbell_lateral_raise"
+      ],
+      "source_pages": {
+        "barra_libre": [
+          240
+        ]
+      },
+      "images": []
+    },
+    {
+      "id": "kb_windmill_no_weight",
+      "name": "Windmill sin peso (calentamiento)",
+      "aliases": [
+        "windmill sin peso"
+      ],
+      "sources": [
+        "efecto_kettlebell"
+      ],
+      "equipment": [
+        "peso_corporal"
+      ],
+      "category": "core",
+      "movement_pattern": "core",
+      "unilateral": true,
+      "difficulty": "basico",
+      "primary_muscles": [
+        "movilidad_cadera",
+        "core"
+      ],
+      "cues": [
+        "5 repeticiones por lado en Calentamiento 2."
+      ],
+      "common_mistakes": [
+        "Flexionar la columna de lado"
+      ],
+      "variants": [
+        "kb_low_windmill"
+      ],
+      "source_pages": {
+        "efecto_kettlebell": [
+          207
+        ]
+      },
+      "images": []
+    }
+  ]
+}
